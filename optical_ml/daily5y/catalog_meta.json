@@ -1,0 +1,9 @@
+{
+ "start": "2017-01-01",
+ "end": "2026-12-10",
+ "min_clear": 0.85,
+ "max_nodata": 0.01,
+ "per_month": 0,
+ "max_tile_cloud": 101.0,
+ "unscreened": 0
+}

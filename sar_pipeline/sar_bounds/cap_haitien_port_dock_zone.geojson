@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"site": "cap_haitien_port", "note": "main commercial pier/quay, hand-identified from Sentinel-2 true color, 2026-09"}, "geometry": {"type": "Polygon", "coordinates": [[[-72.199269, 19.756544], [-72.191999, 19.756544], [-72.191999, 19.760721], [-72.199269, 19.760721], [-72.199269, 19.756544]]]}}]}

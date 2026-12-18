@@ -1,0 +1,1419 @@
+port,site_id,date,satellite,item_id,clear_fraction,image_status,pier_zone,vessels_open_water,vessels_docked,vessels,vessels_masked_static
+Cap-Haitien,cap_haitien_port,2017-01-04,S2A,S2A_18QYG_20170104_0_L2A,0.9965,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-02-03,S2A,S2A_18QYG_20170203_0_L2A,0.9922,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-02-13,S2A,S2A_18QYG_20170213_0_L2A,0.9904,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2017-03-25,S2A,S2A_18QYG_20170325_0_L2A,0.9969,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-04-14,S2A,S2A_18QYG_20170414_0_L2A,0.995,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-05-04,S2A,S2A_18QYG_20170504_0_L2A,0.9944,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-05-24,S2A,S2A_18QYG_20170524_0_L2A,0.9946,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-06-13,S2A,S2A_18QYG_20170613_0_L2A,0.996,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-07-03,S2A,S2A_18QYG_20170703_0_L2A,0.995,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-07-18,S2B,S2B_18QYG_20170718_0_L2A,0.9783,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2017-07-23,S2A,S2A_18QYG_20170723_0_L2A,0.9743,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-08-07,S2B,S2B_18QYG_20170807_0_L2A,0.9742,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-08-12,S2A,S2A_18QYG_20170812_0_L2A,0.9644,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2017-08-27,S2B,S2B_18QYG_20170827_0_L2A,0.9732,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2017-10-06,S2B,S2B_18QYG_20171006_0_L2A,0.8825,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2017-10-11,S2A,S2A_18QYG_20171011_0_L2A,0.9705,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2017-10-26,S2B,S2B_18QYG_20171026_0_L2A,0.982,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2017-10-31,S2A,S2A_18QYG_20171031_0_L2A,0.9039,ok,cloudy,0.0,,,0.0
+Cap-Haitien,cap_haitien_port,2017-11-20,S2A,S2A_18QYG_20171120_0_L2A,0.8723,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2017-12-05,S2B,S2B_18QYG_20171205_0_L2A,0.9976,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2017-12-15,S2B,S2B_18QYG_20171215_0_L2A,0.98,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2017-12-25,S2B,S2B_18QYG_20171225_0_L2A,0.9979,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2017-12-30,S2A,S2A_18QYG_20171230_0_L2A,0.9649,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2018-01-14,S2B,S2B_18QYG_20180114_0_L2A,0.9683,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-01-24,S2B,S2B_18QYG_20180124_0_L2A,0.9844,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-02-08,S2A,S2A_18QYG_20180208_0_L2A,0.9685,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-02-18,S2A,S2A_18QYG_20180218_1_L2A,0.9848,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-02-23,S2B,S2B_18QYG_20180223_0_L2A,0.9692,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-02-28,S2A,S2A_18QYG_20180228_2_L2A,0.9674,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-03-10,S2A,S2A_18QYG_20180310_0_L2A,0.9693,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-03-20,S2A,S2A_18QYG_20180320_0_L2A,0.9838,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2018-03-25,S2B,S2B_18QYG_20180325_0_L2A,0.912,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-03-30,S2A,S2A_18QYG_20180330_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-04-04,S2B,S2B_18QYG_20180404_0_L2A,0.9853,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-04-14,S2B,S2B_18QYG_20180414_0_L2A,0.9971,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-04-19,S2A,S2A_18QYG_20180419_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-04-24,S2B,S2B_18QYG_20180424_0_L2A,0.9821,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-04-29,S2A,S2A_18QYG_20180429_0_L2A,0.9765,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-05-09,S2A,S2A_18QYG_20180509_0_L2A,0.9738,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-05-19,S2A,S2A_18QYG_20180519_0_L2A,0.994,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2018-05-24,S2B,S2B_18QYG_20180524_0_L2A,0.9841,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2018-05-29,S2A,S2A_18QYG_20180529_0_L2A,0.9813,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-06-03,S2B,S2B_18QYG_20180603_1_L2A,0.9994,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-06-13,S2B,S2B_18QYG_20180613_1_L2A,0.9996,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-06-18,S2A,S2A_18QYG_20180618_3_L2A,0.9974,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-06-28,S2A,S2A_18QYG_20180628_0_L2A,0.9446,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-07-03,S2B,S2B_18QYG_20180703_0_L2A,0.8959,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-07-08,S2A,S2A_18QYG_20180708_0_L2A,0.9886,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-07-13,S2B,S2B_18QYG_20180713_1_L2A,0.9991,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-07-18,S2A,S2A_18QYG_20180718_0_L2A,0.9757,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-07-23,S2B,S2B_18QYG_20180723_0_L2A,0.9473,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-07-28,S2A,S2A_18QYG_20180728_1_L2A,0.9966,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-08-02,S2B,S2B_18QYG_20180802_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-08-07,S2A,S2A_18QYG_20180807_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-08-12,S2B,S2B_18QYG_20180812_0_L2A,0.9974,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-08-17,S2A,S2A_18QYG_20180817_1_L2A,0.996,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-08-22,S2B,S2B_18QYG_20180822_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-08-27,S2A,S2A_18QYG_20180827_1_L2A,0.9948,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-09-06,S2A,S2A_18QYG_20180906_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-09-11,S2B,S2B_18QYG_20180911_0_L2A,0.9973,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2018-09-26,S2A,S2A_18QYG_20180926_0_L2A,0.9934,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-10-11,S2B,S2B_18QYG_20181011_0_L2A,0.9945,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-10-21,S2B,S2B_18QYG_20181021_0_L2A,0.9111,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-10-26,S2A,S2A_18QYG_20181026_0_L2A,0.9735,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-11-05,S2A,S2A_18QYG_20181105_0_L2A,0.9692,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-11-10,S2B,S2B_18QYG_20181110_0_L2A,0.9957,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2018-11-20,S2B,S2B_18QYG_20181120_1_L2A,0.981,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-11-25,S2A,S2A_18QYG_20181125_0_L2A,0.9671,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-12-05,S2A,S2A_18QYG_20181205_0_L2A,0.9962,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-12-15,S2A,S2A_18QYG_20181215_0_L2A,0.9967,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-12-20,S2B,S2B_18QYG_20181220_0_L2A,0.9886,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2018-12-25,S2A,S2A_18QYG_20181225_0_L2A,0.9954,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2018-12-30,S2B,S2B_18QYG_20181230_0_L2A,0.9966,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-01-04,S2A,S2A_18QYG_20190104_0_L2A,0.9642,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-01-09,S2B,S2B_18QYG_20190109_0_L2A,0.9969,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-01-14,S2A,S2A_18QYG_20190114_0_L2A,0.9973,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-01-19,S2B,S2B_18QYG_20190119_0_L2A,0.9759,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-01-24,S2A,S2A_18QYG_20190124_0_L2A,0.9967,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2019-01-29,S2B,S2B_18QYG_20190129_0_L2A,0.9977,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-02-03,S2A,S2A_18QYG_20190203_0_L2A,0.9966,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-02-08,S2B,S2B_18QYG_20190208_0_L2A,0.9414,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-02-13,S2A,S2A_18QYG_20190213_0_L2A,0.9972,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2019-02-18,S2B,S2B_18QYG_20190218_0_L2A,0.9979,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2019-02-23,S2A,S2A_18QYG_20190223_0_L2A,0.9078,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2019-03-05,S2A,S2A_18QYG_20190305_0_L2A,0.9975,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2019-03-10,S2B,S2B_18QYG_20190310_0_L2A,0.9966,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-03-15,S2A,S2A_18QYG_20190315_0_L2A,0.9969,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-03-20,S2B,S2B_18QYG_20190320_0_L2A,0.8813,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-03-25,S2A,S2A_18QYG_20190325_0_L2A,0.9732,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-03-30,S2B,S2B_18QYG_20190330_0_L2A,0.9013,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-04-04,S2A,S2A_18QYG_20190404_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-04-09,S2B,S2B_18QYG_20190409_0_L2A,0.9967,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-04-14,S2A,S2A_18QYG_20190414_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-04-19,S2B,S2B_18QYG_20190419_0_L2A,0.9954,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-04-24,S2A,S2A_18QYG_20190424_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-05-14,S2A,S2A_18QYG_20190514_1_L2A,0.9994,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2019-05-24,S2A,S2A_18QYG_20190524_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-06-03,S2A,S2A_18QYG_20190603_0_L2A,0.9669,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-06-18,S2B,S2B_18QYG_20190618_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-06-23,S2A,S2A_18QYG_20190623_1_L2A,0.9995,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-07-03,S2A,S2A_18QYG_20190703_2_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-07-08,S2B,S2B_18QYG_20190708_1_L2A,0.9995,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-07-13,S2A,S2A_18QYG_20190713_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-07-18,S2B,S2B_18QYG_20190718_1_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2019-07-23,S2A,S2A_18QYG_20190723_1_L2A,0.9995,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-08-02,S2A,S2A_18QYG_20190802_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-08-12,S2A,S2A_18QYG_20190812_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-08-22,S2A,S2A_18QYG_20190822_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-09-01,S2A,S2A_18QYG_20190901_1_L2A,0.9921,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-09-06,S2B,S2B_18QYG_20190906_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-09-11,S2A,S2A_18QYG_20190911_0_L2A,0.8662,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-09-16,S2B,S2B_18QYG_20190916_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-10-01,S2A,S2A_18QYG_20191001_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-10-06,S2B,S2B_18QYG_20191006_0_L2A,0.9688,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-10-11,S2A,S2A_18QYG_20191011_3_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-10-16,S2B,S2B_18QYG_20191016_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-10-21,S2A,S2A_18QYG_20191021_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-10-26,S2B,S2B_18QYG_20191026_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-10-31,S2A,S2A_18QYG_20191031_1_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2019-11-05,S2B,S2B_18QYG_20191105_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-11-10,S2A,S2A_18QYG_20191110_0_L2A,0.9969,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-11-15,S2B,S2B_18QYG_20191115_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-12-05,S2B,S2B_18QYG_20191205_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2019-12-30,S2A,S2A_18QYG_20191230_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-01-04,S2B,S2B_18QYG_20200104_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-01-09,S2A,S2A_18QYG_20200109_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-01-24,S2B,S2B_18QYG_20200124_0_L2A,0.9094,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2020-01-29,S2A,S2A_18QYG_20200129_1_L2A,0.9995,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2020-02-08,S2A,S2A_18QYG_20200208_0_L2A,0.9676,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-02-28,S2A,S2A_18QYG_20200228_0_L2A,0.9708,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-03-04,S2B,S2B_18QYG_20200304_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2020-03-14,S2B,S2B_18QYG_20200314_0_L2A,0.9888,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-03-24,S2B,S2B_18QYG_20200324_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-03-29,S2A,S2A_18QYG_20200329_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2020-04-03,S2B,S2B_18QYG_20200403_0_L2A,0.9348,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-04-08,S2A,S2A_18QYG_20200408_1_L2A,0.9956,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2020-04-13,S2B,S2B_18QYG_20200413_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-04-18,S2A,S2A_18QYG_20200418_1_L2A,0.9996,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-04-23,S2B,S2B_18QYG_20200423_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-04-28,S2A,S2A_18QYG_20200428_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-05-03,S2B,S2B_18QYG_20200503_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-05-08,S2A,S2A_18QYG_20200508_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-05-13,S2B,S2B_18QYG_20200513_2_L2A,0.9998,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2020-05-18,S2A,S2A_18QYG_20200518_0_L2A,0.9732,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2020-05-28,S2A,S2A_18QYG_20200528_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-06-02,S2B,S2B_18QYG_20200602_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-06-07,S2A,S2A_18QYG_20200607_1_L2A,0.9944,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-06-22,S2B,S2B_18QYG_20200622_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-07-02,S2B,S2B_18QYG_20200702_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2020-07-07,S2A,S2A_18QYG_20200707_0_L2A,0.9292,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-07-17,S2A,S2A_18QYG_20200717_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-07-27,S2A,S2A_18QYG_20200727_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-08-06,S2A,S2A_18QYG_20200806_1_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2020-08-21,S2B,S2B_18QYG_20200821_1_L2A,0.9996,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2020-08-26,S2A,S2A_18QYG_20200826_1_L2A,0.9996,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2020-09-10,S2B,S2B_18QYG_20200910_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-09-15,S2A,S2A_18QYG_20200915_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2020-09-20,S2B,S2B_18QYG_20200920_1_L2A,0.9999,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2020-09-25,S2A,S2A_18QYG_20200925_1_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2020-10-10,S2B,S2B_18QYG_20201010_1_L2A,0.9906,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2020-10-15,S2A,S2A_18QYG_20201015_1_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2020-10-20,S2B,S2B_18QYG_20201020_0_L2A,0.9699,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-11-14,S2A,S2A_18QYG_20201114_1_L2A,0.9987,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2020-11-24,S2A,S2A_18QYG_20201124_0_L2A,0.9178,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2020-12-14,S2A,S2A_18QYG_20201214_0_L2A,0.9431,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2021-01-03,S2A,S2A_18QYG_20210103_1_L2A,0.9936,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2021-01-23,S2A,S2A_18QYG_20210123_0_L2A,0.9367,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2021-01-28,S2B,S2B_18QYG_20210128_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-02-07,S2B,S2B_18QYG_20210207_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-02-12,S2A,S2A_18QYG_20210212_1_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2021-02-17,S2B,S2B_18QYG_20210217_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-02-22,S2A,S2A_18QYG_20210222_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-02-27,S2B,S2B_18QYG_20210227_1_L2A,0.9978,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-03-04,S2A,S2A_18QYG_20210304_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-03-14,S2A,S2A_18QYG_20210314_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-03-19,S2B,S2B_18QYG_20210319_2_L2A,0.9999,ok,usable,1.0,4,5,0.0
+Cap-Haitien,cap_haitien_port,2021-03-24,S2A,S2A_18QYG_20210324_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-03-29,S2B,S2B_18QYG_20210329_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-04-13,S2A,S2A_18QYG_20210413_0_L2A,0.9129,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-04-18,S2B,S2B_18QYG_20210418_2_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-04-23,S2A,S2A_18QYG_20210423_2_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2021-04-28,S2B,S2B_18QYG_20210428_0_L2A,0.9929,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-05-03,S2A,S2A_18QYG_20210503_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-05-08,S2B,S2B_18QYG_20210508_1_L2A,1.0,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2021-05-13,S2A,S2A_18QYG_20210513_1_L2A,0.9996,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-05-18,S2B,S2B_18QYG_20210518_1_L2A,1.0,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2021-05-23,S2A,S2A_18QYG_20210523_1_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2021-05-28,S2B,S2B_18QYG_20210528_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-06-07,S2B,S2B_18QYG_20210607_1_L2A,0.9997,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-06-12,S2A,S2A_18QYG_20210612_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-06-17,S2B,S2B_18QYG_20210617_1_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-06-22,S2A,S2A_18QYG_20210622_2_L2A,1.0,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2021-06-27,S2B,S2B_18QYG_20210627_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-07-07,S2B,S2B_18QYG_20210707_1_L2A,0.9982,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-07-17,S2B,S2B_18QYG_20210717_1_L2A,0.9996,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2021-07-22,S2A,S2A_18QYG_20210722_0_L2A,0.9817,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-07-27,S2B,S2B_18QYG_20210727_1_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2021-08-01,S2A,S2A_18QYG_20210801_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-08-06,S2B,S2B_18QYG_20210806_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-08-21,S2A,S2A_18QYG_20210821_1_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-08-26,S2B,S2B_18QYG_20210826_1_L2A,0.9439,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-09-05,S2B,S2B_18QYG_20210905_1_L2A,0.9998,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2021-09-10,S2A,S2A_18QYG_20210910_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-09-15,S2B,S2B_18QYG_20210915_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2021-09-25,S2B,S2B_18QYG_20210925_1_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2021-10-10,S2A,S2A_18QYG_20211010_1_L2A,0.9897,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2021-10-25,S2B,S2B_18QYG_20211025_1_L2A,0.9996,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2021-10-30,S2A,S2A_18QYG_20211030_1_L2A,1.0,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2021-11-04,S2B,S2B_18QYG_20211104_1_L2A,0.9995,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2021-11-14,S2B,S2B_18QYG_20211114_0_L2A,0.986,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2021-11-19,S2A,S2A_18QYG_20211119_1_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2021-11-24,S2B,S2B_18QYG_20211124_0_L2A,0.9485,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2021-11-29,S2A,S2A_18QYG_20211129_1_L2A,1.0,ok,usable,1.0,3,4,0.0
+Cap-Haitien,cap_haitien_port,2021-12-09,S2A,S2A_18QYG_20211209_1_L2A,1.0,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2021-12-14,S2B,S2B_18QYG_20211214_1_L2A,0.9989,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2021-12-19,S2A,S2A_18QYG_20211219_1_L2A,0.9998,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2021-12-29,S2A,S2A_18QYG_20211229_0_L2A,0.9283,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2022-01-03,S2B,S2B_18QYG_20220103_0_L2A,0.9977,ok,usable,1.0,3,4,0.0
+Cap-Haitien,cap_haitien_port,2022-01-18,S2A,S2A_18QYG_20220118_0_L2A,0.9655,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2022-01-23,S2B,S2B_18QYG_20220123_0_L2A,0.9981,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2022-01-28,S2A,S2A_18QYG_20220128_0_L2A,0.959,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2022-02-07,S2A,S2A_18QYG_20220207_0_L2A,0.979,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2022-02-12,S2B,S2B_18QYG_20220212_0_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2022-02-22,S2B,S2B_18QYG_20220222_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2022-02-27,S2A,S2A_18QYG_20220227_0_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2022-03-04,S2B,S2B_18QYG_20220304_0_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2022-03-09,S2A,S2A_18QYG_20220309_0_L2A,1.0,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2022-03-14,S2B,S2B_18QYG_20220314_0_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2022-03-19,S2A,S2A_18QYG_20220319_0_L2A,0.9997,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2022-03-24,S2B,S2B_18QYG_20220324_0_L2A,0.9999,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2022-04-03,S2B,S2B_18QYG_20220403_0_L2A,1.0,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2022-04-08,S2A,S2A_18QYG_20220408_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2022-04-13,S2B,S2B_18QYG_20220413_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2022-04-23,S2B,S2B_18QYG_20220423_0_L2A,0.9999,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2022-05-03,S2B,S2B_18QYG_20220503_0_L2A,0.9999,ok,usable,4.0,1,5,0.0
+Cap-Haitien,cap_haitien_port,2022-05-08,S2A,S2A_18QYG_20220508_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-05-18,S2A,S2A_18QYG_20220518_0_L2A,0.9976,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-05-28,S2A,S2A_18QYG_20220528_0_L2A,0.9999,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2022-06-07,S2A,S2A_18QYG_20220607_0_L2A,0.8885,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2022-06-12,S2B,S2B_18QYG_20220612_0_L2A,0.9687,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2022-06-17,S2A,S2A_18QYG_20220617_0_L2A,1.0,ok,usable,4.0,1,5,0.0
+Cap-Haitien,cap_haitien_port,2022-06-22,S2B,S2B_18QYG_20220622_0_L2A,1.0,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2022-06-27,S2A,S2A_18QYG_20220627_0_L2A,0.9995,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-07-02,S2B,S2B_18QYG_20220702_0_L2A,0.9998,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2022-07-12,S2B,S2B_18QYG_20220712_0_L2A,0.998,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2022-07-27,S2A,S2A_18QYG_20220727_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-08-01,S2B,S2B_18QYG_20220801_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-08-11,S2B,S2B_18QYG_20220811_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2022-08-16,S2A,S2A_18QYG_20220816_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2022-08-21,S2B,S2B_18QYG_20220821_0_L2A,0.9999,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2022-08-26,S2A,S2A_18QYG_20220826_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2022-09-05,S2A,S2A_18QYG_20220905_0_L2A,0.9429,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-09-10,S2B,S2B_18QYG_20220910_0_L2A,0.998,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2022-09-25,S2A,S2A_18QYG_20220925_0_L2A,1.0,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2022-10-05,S2A,S2A_18QYG_20221005_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-10-10,S2B,S2B_18QYG_20221010_0_L2A,0.9997,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-10-20,S2B,S2B_18QYG_20221020_0_L2A,0.9612,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2022-10-30,S2B,S2B_18QYG_20221030_0_L2A,0.9446,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-11-09,S2B,S2B_18QYG_20221109_0_L2A,0.9997,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2022-11-14,S2A,S2A_18QYG_20221114_0_L2A,0.9986,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2022-11-19,S2B,S2B_18QYG_20221119_0_L2A,0.9864,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2022-11-24,S2A,S2A_18QYG_20221124_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-11-29,S2B,S2B_18QYG_20221129_0_L2A,0.9996,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2022-12-09,S2B,S2B_18QYG_20221209_0_L2A,0.8967,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2022-12-14,S2A,S2A_18QYG_20221214_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2022-12-19,S2B,S2B_18QYG_20221219_0_L2A,0.9397,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2022-12-24,S2A,S2A_18QYG_20221224_0_L2A,0.9998,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2022-12-29,S2B,S2B_18QYG_20221229_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2023-01-03,S2A,S2A_18QYG_20230103_0_L2A,0.9993,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2023-01-08,S2B,S2B_18QYG_20230108_0_L2A,0.9845,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-01-13,S2A,S2A_18QYG_20230113_0_L2A,0.981,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2023-01-18,S2B,S2B_18QYG_20230118_0_L2A,1.0,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-01-23,S2A,S2A_18QYG_20230123_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2023-02-02,S2A,S2A_18QYG_20230202_0_L2A,1.0,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2023-02-07,S2B,S2B_18QYG_20230207_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2023-02-12,S2A,S2A_18QYG_20230212_0_L2A,0.9997,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-02-22,S2A,S2A_18QYG_20230222_0_L2A,0.9997,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-02-27,S2B,S2B_18QYG_20230227_0_L2A,1.0,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-03-04,S2A,S2A_18QYG_20230304_0_L2A,0.9998,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-03-14,S2A,S2A_18QYG_20230314_0_L2A,0.9999,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-03-19,S2B,S2B_18QYG_20230319_0_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2023-03-24,S2A,S2A_18QYG_20230324_0_L2A,0.9994,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-03-29,S2B,S2B_18QYG_20230329_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-04-03,S2A,S2A_18QYG_20230403_0_L2A,0.9999,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-04-08,S2B,S2B_18QYG_20230408_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-04-23,S2A,S2A_18QYG_20230423_0_L2A,0.9599,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-04-28,S2B,S2B_18QYG_20230428_0_L2A,1.0,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2023-05-03,S2A,S2A_18QYG_20230503_0_L2A,0.9978,ok,usable,4.0,0,4,0.0
+Cap-Haitien,cap_haitien_port,2023-05-08,S2B,S2B_18QYG_20230508_0_L2A,0.9999,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-05-18,S2B,S2B_18QYG_20230518_0_L2A,0.9995,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-05-23,S2A,S2A_18QYG_20230523_0_L2A,1.0,ok,usable,5.0,2,7,0.0
+Cap-Haitien,cap_haitien_port,2023-06-12,S2A,S2A_18QYG_20230612_0_L2A,0.9941,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-06-17,S2B,S2B_18QYG_20230617_0_L2A,0.9999,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2023-06-22,S2A,S2A_18QYG_20230622_0_L2A,0.9978,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2023-07-07,S2B,S2B_18QYG_20230707_0_L2A,0.9997,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2023-07-12,S2A,S2A_18QYG_20230712_0_L2A,1.0,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2023-07-17,S2B,S2B_18QYG_20230717_0_L2A,0.9999,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-07-22,S2A,S2A_18QYG_20230722_0_L2A,0.9755,ok,usable,4.0,1,5,0.0
+Cap-Haitien,cap_haitien_port,2023-07-27,S2B,S2B_18QYG_20230727_0_L2A,0.9999,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-08-01,S2A,S2A_18QYG_20230801_0_L2A,0.9787,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2023-08-06,S2B,S2B_18QYG_20230806_0_L2A,0.9997,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2023-08-16,S2B,S2B_18QYG_20230816_0_L2A,0.9239,ok,usable,4.0,0,4,0.0
+Cap-Haitien,cap_haitien_port,2023-08-21,S2A,S2A_18QYG_20230821_0_L2A,1.0,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-08-26,S2B,S2B_18QYG_20230826_0_L2A,0.9314,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-08-31,S2A,S2A_18QYG_20230831_0_L2A,1.0,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2023-09-05,S2B,S2B_18QYG_20230905_0_L2A,0.9998,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-09-10,S2A,S2A_18QYG_20230910_0_L2A,1.0,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-09-20,S2A,S2A_18QYG_20230920_0_L2A,0.9997,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-09-30,S2A,S2A_18QYG_20230930_1_L2A,1.0,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-10-05,S2B,S2B_18QYG_20231005_0_L2A,0.9724,ok,usable,4.0,0,4,0.0
+Cap-Haitien,cap_haitien_port,2023-10-10,S2A,S2A_18QYG_20231010_0_L2A,1.0,ok,usable,7.0,0,7,0.0
+Cap-Haitien,cap_haitien_port,2023-10-15,S2B,S2B_18QYG_20231015_0_L2A,0.9768,ok,usable,5.0,0,5,0.0
+Cap-Haitien,cap_haitien_port,2023-11-04,S2B,S2B_18QYG_20231104_0_L2A,1.0,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-11-09,S2A,S2A_18QYG_20231109_0_L2A,0.9592,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-11-14,S2B,S2B_18QYG_20231114_0_L2A,0.9979,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2023-11-24,S2B,S2B_18QYG_20231124_0_L2A,0.9951,ok,usable,4.0,0,4,0.0
+Cap-Haitien,cap_haitien_port,2023-11-29,S2A,S2A_18QYG_20231129_0_L2A,0.9495,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2023-12-09,S2A,S2A_18QYG_20231209_0_L2A,0.9813,ok,usable,2.0,3,5,0.0
+Cap-Haitien,cap_haitien_port,2023-12-24,S2B,S2B_18QYG_20231224_0_L2A,0.9056,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2023-12-29,S2A,S2A_18QYG_20231229_0_L2A,0.9999,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2024-01-08,S2A,S2A_18QYG_20240108_0_L2A,0.9999,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2024-01-13,S2B,S2B_18QYG_20240113_0_L2A,0.9832,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2024-01-18,S2A,S2A_18QYG_20240118_0_L2A,0.9959,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2024-01-28,S2A,S2A_18QYG_20240128_0_L2A,0.9935,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2024-02-07,S2A,S2A_18QYG_20240207_0_L2A,0.8762,ok,usable,1.0,3,4,0.0
+Cap-Haitien,cap_haitien_port,2024-02-12,S2B,S2B_18QYG_20240212_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-02-17,S2A,S2A_18QYG_20240217_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2024-03-08,S2A,S2A_18QYG_20240308_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2024-03-13,S2B,S2B_18QYG_20240313_0_L2A,1.0,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2024-03-18,S2A,S2A_18QYG_20240318_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2024-03-23,S2B,S2B_18QYG_20240323_0_L2A,1.0,ok,usable,3.0,1,4,0.0
+Cap-Haitien,cap_haitien_port,2024-03-28,S2A,S2A_18QYG_20240328_0_L2A,1.0,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2024-04-02,S2B,S2B_18QYG_20240402_0_L2A,1.0,ok,usable,2.0,3,5,0.0
+Cap-Haitien,cap_haitien_port,2024-04-07,S2A,S2A_18QYG_20240407_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2024-04-12,S2B,S2B_18QYG_20240412_0_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2024-04-17,S2A,S2A_18QYG_20240417_0_L2A,0.9309,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2024-04-22,S2B,S2B_18QYG_20240422_0_L2A,0.9262,ok,usable,4.0,1,5,0.0
+Cap-Haitien,cap_haitien_port,2024-05-07,S2A,S2A_18QYG_20240507_0_L2A,0.9756,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2024-05-12,S2B,S2B_18QYG_20240512_0_L2A,1.0,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2024-05-17,S2A,S2A_18QYG_20240517_0_L2A,1.0,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2024-06-01,S2B,S2B_18QYG_20240601_0_L2A,0.8867,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2024-06-11,S2B,S2B_18QYG_20240611_0_L2A,1.0,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2024-06-26,S2A,S2A_18QYG_20240626_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-07-11,S2B,S2B_18QYG_20240711_0_L2A,0.992,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2024-07-31,S2B,S2B_18QYG_20240731_0_L2A,0.9978,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2024-08-05,S2A,S2A_18QYG_20240805_0_L2A,0.9002,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2024-08-10,S2B,S2B_18QYG_20240810_0_L2A,0.9998,ok,usable,1.0,4,5,0.0
+Cap-Haitien,cap_haitien_port,2024-08-20,S2B,S2B_18QYG_20240820_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-08-25,S2A,S2A_18QYG_20240825_0_L2A,1.0,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2024-09-04,S2A,S2A_18QYG_20240904_0_L2A,0.9543,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2024-09-09,S2B,S2B_18QYG_20240909_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-09-14,S2A,S2A_18QYG_20240914_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-09-19,S2B,S2B_18QYG_20240919_0_L2A,0.9809,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2024-10-04,S2A,S2A_18QYG_20241004_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2024-10-14,S2A,S2A_18QYG_20241014_0_L2A,0.9353,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2024-10-24,S2A,S2A_18QYG_20241024_0_L2A,0.9923,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-12-03,S2A,S2A_18QYG_20241203_0_L2A,0.9667,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-12-13,S2A,S2A_18QYG_20241213_0_L2A,0.9825,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2024-12-13,S2C,S2C_18QYG_20241213_1_L2A,0.9785,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2024-12-18,S2B,S2B_18QYG_20241218_0_L2A,0.9311,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-01-02,S2A,S2A_18QYG_20250102_0_L2A,0.9454,ok,usable,4.0,1,5,0.0
+Cap-Haitien,cap_haitien_port,2025-01-12,S2A,S2A_18QYG_20250112_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-01-17,S2B,S2B_18QYG_20250117_0_L2A,0.9186,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2025-01-22,S2C,S2C_18QYG_20250122_0_L2A,0.9996,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-01-27,S2B,S2B_18QYG_20250127_0_L2A,0.9943,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2025-02-06,S2B,S2B_18QYG_20250206_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-02-11,S2C,S2C_18QYG_20250211_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2025-02-16,S2B,S2B_18QYG_20250216_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2025-02-21,S2C,S2C_18QYG_20250221_0_L2A,0.9918,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-03-08,S2B,S2B_18QYG_20250308_0_L2A,0.998,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2025-03-15,S2A,S2A_18QYG_20250315_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2025-03-18,S2B,S2B_18QYG_20250318_0_L2A,0.956,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-03-23,S2C,S2C_18QYG_20250323_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-03-28,S2B,S2B_18QYG_20250328_0_L2A,1.0,ok,usable,0.0,4,4,0.0
+Cap-Haitien,cap_haitien_port,2025-04-02,S2C,S2C_18QYG_20250402_0_L2A,0.9998,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-04-04,S2A,S2A_18QYG_20250404_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-04-07,S2B,S2B_18QYG_20250407_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2025-04-17,S2B,S2B_18QYG_20250417_0_L2A,0.9975,ok,usable,4.0,1,5,0.0
+Cap-Haitien,cap_haitien_port,2025-04-24,S2A,S2A_18QYG_20250424_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-04-27,S2B,S2B_18QYG_20250427_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2025-05-02,S2C,S2C_18QYG_20250502_0_L2A,1.0,ok,usable,4.0,2,6,0.0
+Cap-Haitien,cap_haitien_port,2025-05-07,S2B,S2B_18QYG_20250507_0_L2A,0.9844,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-05-12,S2C,S2C_18QYG_20250512_0_L2A,0.9642,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2025-05-14,S2A,S2A_18QYG_20250514_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2025-05-17,S2B,S2B_18QYG_20250517_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2025-05-22,S2C,S2C_18QYG_20250522_0_L2A,0.9787,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2025-05-27,S2B,S2B_18QYG_20250527_0_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2025-06-03,S2A,S2A_18QYG_20250603_0_L2A,0.9997,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2025-06-06,S2B,S2B_18QYG_20250606_0_L2A,0.9999,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2025-06-11,S2C,S2C_18QYG_20250611_0_L2A,0.9636,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-07-06,S2B,S2B_18QYG_20250706_1_L2A,0.9998,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2025-07-11,S2C,S2C_18QYG_20250711_0_L2A,0.9752,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-07-13,S2A,S2A_18QYG_20250713_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-07-16,S2B,S2B_18QYG_20250716_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2025-07-31,S2C,S2C_18QYG_20250731_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-08-05,S2B,S2B_18QYG_20250805_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2025-08-10,S2C,S2C_18QYG_20250810_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-08-15,S2B,S2B_18QYG_20250815_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2025-08-22,S2A,S2A_18QYG_20250822_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-08-25,S2B,S2B_18QYG_20250825_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-08-30,S2C,S2C_18QYG_20250830_0_L2A,0.9961,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2025-09-14,S2B,S2B_18QYG_20250914_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-09-19,S2C,S2C_18QYG_20250919_0_L2A,0.9038,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2025-09-24,S2B,S2B_18QYG_20250924_0_L2A,0.9986,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2025-09-29,S2C,S2C_18QYG_20250929_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-10-04,S2B,S2B_18QYG_20251004_0_L2A,0.9978,no_imagery,,,,,
+Cap-Haitien,cap_haitien_port,2025-10-19,S2C,S2C_18QYG_20251019_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-11-03,S2B,S2B_18QYG_20251103_0_L2A,0.9969,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-11-08,S2C,S2C_18QYG_20251108_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-11-10,S2A,S2A_18QYG_20251110_0_L2A,0.9983,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2025-11-13,S2B,S2B_18QYG_20251113_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-11-18,S2C,S2C_18QYG_20251118_0_L2A,0.9242,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2025-11-28,S2C,S2C_18QYG_20251128_0_L2A,0.9913,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2025-12-03,S2B,S2B_18QYG_20251203_0_L2A,0.9032,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2025-12-08,S2C,S2C_18QYG_20251208_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-12-13,S2B,S2B_18QYG_20251213_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-12-18,S2C,S2C_18QYG_20251218_0_L2A,0.9984,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2025-12-20,S2A,S2A_18QYG_20251220_0_L2A,1.0,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2025-12-23,S2B,S2B_18QYG_20251223_0_L2A,0.9772,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-01-02,S2B,S2B_18QYG_20260102_0_L2A,0.8603,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-01-12,S2B,S2B_18QYG_20260112_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-01-22,S2B,S2B_18QYG_20260122_0_L2A,0.9842,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-01-27,S2C,S2C_18QYG_20260127_0_L2A,1.0,ok,usable,2.0,0,2,0.0
+Cap-Haitien,cap_haitien_port,2026-02-11,S2B,S2B_18QYG_20260211_0_L2A,0.9917,ok,usable,1.0,3,4,0.0
+Cap-Haitien,cap_haitien_port,2026-02-16,S2C,S2C_18QYG_20260216_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-02-21,S2B,S2B_18QYG_20260221_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-02-26,S2C,S2C_18QYG_20260226_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2026-03-03,S2B,S2B_18QYG_20260303_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2026-03-10,S2A,S2A_18QYG_20260310_0_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2026-03-13,S2B,S2B_18QYG_20260313_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Cap-Haitien,cap_haitien_port,2026-03-18,S2C,S2C_18QYG_20260318_0_L2A,0.998,ok,usable,3.0,0,3,0.0
+Cap-Haitien,cap_haitien_port,2026-03-28,S2C,S2C_18QYG_20260328_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-04-07,S2C,S2C_18QYG_20260407_0_L2A,0.9999,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2026-04-09,S2A,S2A_18QYG_20260409_0_L2A,1.0,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2026-04-17,S2C,S2C_18QYG_20260417_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2026-04-22,S2B,S2B_18QYG_20260422_0_L2A,0.908,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-04-27,S2C,S2C_18QYG_20260427_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-04-29,S2A,S2A_18QYG_20260429_1_L2A,0.9995,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-05-02,S2B,S2B_18QYG_20260502_0_L2A,0.972,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2026-05-07,S2C,S2C_18QYG_20260507_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-05-12,S2B,S2B_18QYG_20260512_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-05-17,S2C,S2C_18QYG_20260517_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-05-22,S2B,S2B_18QYG_20260522_0_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-06-01,S2B,S2B_18QYG_20260601_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-06-06,S2C,S2C_18QYG_20260606_0_L2A,0.9698,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-06-08,S2A,S2A_18QYG_20260608_0_L2A,0.9406,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-06-21,S2B,S2B_18QYG_20260621_0_L2A,0.9999,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2026-06-28,S2A,S2A_18QYG_20260628_0_L2A,0.9977,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-07-01,S2B,S2B_18QYG_20260701_0_L2A,0.9998,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2026-07-11,S2B,S2B_18QYG_20260711_0_L2A,0.9271,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2026-07-16,S2C,S2C_18QYG_20260716_0_L2A,0.9997,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-07-26,S2C,S2C_18QYG_20260726_0_L2A,0.9993,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-07-28,S2A,S2A_18QYG_20260728_0_L2A,1.0,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2026-07-31,S2B,S2B_18QYG_20260731_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-08-10,S2B,S2B_18QYG_20260810_0_L2A,0.9999,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-08-15,S2C,S2C_18QYG_20260815_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-08-17,S2A,S2A_18QYG_20260817_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-08-20,S2B,S2B_18QYG_20260820_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-08-25,S2C,S2C_18QYG_20260825_0_L2A,1.0,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2026-08-30,S2B,S2B_18QYG_20260830_0_L2A,1.0,ok,usable,2.0,2,4,0.0
+Cap-Haitien,cap_haitien_port,2026-09-04,S2C,S2C_18QYG_20260904_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-09-09,S2B,S2B_18QYG_20260909_0_L2A,0.9999,ok,usable,3.0,2,5,0.0
+Cap-Haitien,cap_haitien_port,2026-09-14,S2C,S2C_18QYG_20260914_0_L2A,1.0,ok,usable,1.0,3,4,0.0
+Cap-Haitien,cap_haitien_port,2026-09-24,S2C,S2C_18QYG_20260924_0_L2A,0.9849,ok,usable,0.0,3,3,0.0
+Cap-Haitien,cap_haitien_port,2026-09-26,S2A,S2A_18QYG_20260926_0_L2A,0.872,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-10-09,S2B,S2B_18QYG_20261009_0_L2A,0.9997,ok,usable,2.0,1,3,0.0
+Cap-Haitien,cap_haitien_port,2026-10-14,S2C,S2C_18QYG_20261014_0_L2A,0.8798,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-10-16,S2A,S2A_18QYG_20261016_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Cap-Haitien,cap_haitien_port,2026-10-19,S2B,S2B_18QYG_20261019_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-10-29,S2B,S2B_18QYG_20261029_1_L2A,1.0,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-11-03,S2C,S2C_18QYG_20261103_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-11-13,S2C,S2C_18QYG_20261113_0_L2A,0.9948,ok,usable,0.0,1,1,0.0
+Cap-Haitien,cap_haitien_port,2026-11-18,S2B,S2B_18QYG_20261118_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Cap-Haitien,cap_haitien_port,2026-11-28,S2B,S2B_18QYG_20261128_0_L2A,1.0,ok,usable,1.0,2,3,0.0
+Cap-Haitien,cap_haitien_port,2026-12-03,S2C,S2C_18QYG_20261203_0_L2A,0.9695,ok,usable,0.0,2,2,0.0
+Cap-Haitien,cap_haitien_port,2026-12-08,S2B,S2B_18QYG_20261208_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Port-au-Prince,port_au_prince_main,2017-01-04,S2A,S2A_18QYF_20170104_0_L2A,0.995,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2017-01-24,S2A,S2A_18QYF_20170124_0_L2A,0.9382,ok,usable,0.0,2,2,0.0
+Port-au-Prince,port_au_prince_main,2017-02-03,S2A,S2A_18QYF_20170203_0_L2A,0.9838,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2017-03-05,S2A,S2A_18QYF_20170305_0_L2A,0.9942,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2017-03-25,S2A,S2A_18QYF_20170325_0_L2A,0.9937,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2017-04-14,S2A,S2A_18QYF_20170414_0_L2A,0.9872,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2017-05-04,S2A,S2A_18QYF_20170504_0_L2A,0.9837,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2017-05-24,S2A,S2A_18QYF_20170524_0_L2A,0.9862,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2017-07-18,S2B,S2B_18QYF_20170718_0_L2A,0.9491,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2017-08-07,S2B,S2B_18QYF_20170807_0_L2A,0.9298,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2017-08-12,S2A,S2A_18QYF_20170812_0_L2A,0.9917,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2017-10-26,S2B,S2B_18QYF_20171026_0_L2A,0.9359,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2017-10-31,S2A,S2A_18QYF_20171031_0_L2A,0.8838,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2017-11-20,S2A,S2A_18QYF_20171120_0_L2A,0.9364,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2017-12-10,S2A,S2A_18QYF_20171210_0_L2A,0.9871,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2017-12-15,S2B,S2B_18QYF_20171215_0_L2A,0.963,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2017-12-25,S2B,S2B_18QYF_20171225_0_L2A,0.9944,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2017-12-30,S2A,S2A_18QYF_20171230_0_L2A,0.9329,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2018-01-14,S2B,S2B_18QYF_20180114_0_L2A,0.9026,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2018-01-24,S2B,S2B_18QYF_20180124_0_L2A,0.9968,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2018-02-03,S2B,S2B_18QYF_20180203_0_L2A,0.9964,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2018-02-08,S2A,S2A_18QYF_20180208_0_L2A,0.9916,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2018-02-13,S2B,S2B_18QYF_20180213_0_L2A,0.9949,ok,usable,6.0,0,6,0.0
+Port-au-Prince,port_au_prince_main,2018-02-18,S2A,S2A_18QYF_20180218_1_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2018-02-23,S2B,S2B_18QYF_20180223_0_L2A,0.8776,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2018-02-28,S2A,S2A_18QYF_20180228_2_L2A,0.9939,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2018-03-05,S2B,S2B_18QYF_20180305_1_L2A,0.9999,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2018-03-20,S2A,S2A_18QYF_20180320_0_L2A,0.9057,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2018-03-25,S2B,S2B_18QYF_20180325_0_L2A,0.9953,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2018-03-30,S2A,S2A_18QYF_20180330_1_L2A,0.9999,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2018-04-04,S2B,S2B_18QYF_20180404_0_L2A,0.9296,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2018-04-09,S2A,S2A_18QYF_20180409_0_L2A,0.9797,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2018-04-29,S2A,S2A_18QYF_20180429_0_L2A,0.8647,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2018-05-24,S2B,S2B_18QYF_20180524_0_L2A,0.948,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2018-06-08,S2A,S2A_18QYF_20180608_1_L2A,0.9974,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2018-06-18,S2A,S2A_18QYF_20180618_0_L2A,0.866,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2018-06-23,S2B,S2B_18QYF_20180623_0_L2A,0.9151,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2018-06-28,S2A,S2A_18QYF_20180628_1_L2A,0.9606,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2018-07-13,S2B,S2B_18QYF_20180713_1_L2A,0.9975,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2018-07-23,S2B,S2B_18QYF_20180723_1_L2A,0.8651,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2018-07-28,S2A,S2A_18QYF_20180728_0_L2A,0.947,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2018-08-02,S2B,S2B_18QYF_20180802_3_L2A,0.9968,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2018-08-17,S2A,S2A_18QYF_20180817_1_L2A,0.9965,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2018-09-06,S2A,S2A_18QYF_20180906_0_L2A,0.9934,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2018-09-11,S2B,S2B_18QYF_20180911_0_L2A,0.9234,ok,usable,5.0,0,5,1.0
+Port-au-Prince,port_au_prince_main,2018-09-26,S2A,S2A_18QYF_20180926_1_L2A,0.8644,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2018-10-16,S2A,S2A_18QYF_20181016_1_L2A,0.9992,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2018-10-21,S2B,S2B_18QYF_20181021_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2018-10-26,S2A,S2A_18QYF_20181026_0_L2A,0.8765,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2018-11-05,S2A,S2A_18QYF_20181105_0_L2A,0.9944,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2018-11-10,S2B,S2B_18QYF_20181110_0_L2A,0.9407,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2018-11-15,S2A,S2A_18QYF_20181115_0_L2A,0.9799,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2018-11-20,S2B,S2B_18QYF_20181120_0_L2A,0.9971,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2018-11-25,S2A,S2A_18QYF_20181125_0_L2A,0.9942,ok,usable,6.0,1,7,0.0
+Port-au-Prince,port_au_prince_main,2018-12-05,S2A,S2A_18QYF_20181205_0_L2A,0.9965,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2018-12-10,S2B,S2B_18QYF_20181210_0_L2A,0.9951,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2018-12-15,S2A,S2A_18QYF_20181215_0_L2A,0.9898,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2018-12-20,S2B,S2B_18QYF_20181220_0_L2A,0.9961,ok,usable,3.0,2,5,0.0
+Port-au-Prince,port_au_prince_main,2018-12-25,S2A,S2A_18QYF_20181225_0_L2A,0.9941,ok,usable,4.0,1,5,1.0
+Port-au-Prince,port_au_prince_main,2018-12-30,S2B,S2B_18QYF_20181230_1_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2019-01-04,S2A,S2A_18QYF_20190104_0_L2A,0.9948,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2019-01-09,S2B,S2B_18QYF_20190109_0_L2A,0.9972,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2019-01-14,S2A,S2A_18QYF_20190114_0_L2A,0.9938,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2019-01-24,S2A,S2A_18QYF_20190124_0_L2A,0.9932,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2019-02-03,S2A,S2A_18QYF_20190203_0_L2A,0.9942,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2019-02-08,S2B,S2B_18QYF_20190208_0_L2A,0.9963,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2019-02-13,S2A,S2A_18QYF_20190213_0_L2A,0.9771,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2019-02-18,S2B,S2B_18QYF_20190218_0_L2A,0.9838,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2019-02-23,S2A,S2A_18QYF_20190223_0_L2A,0.9027,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2019-03-05,S2A,S2A_18QYF_20190305_0_L2A,0.9786,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2019-03-10,S2B,S2B_18QYF_20190310_0_L2A,0.993,ok,usable,3.0,1,4,0.0
+Port-au-Prince,port_au_prince_main,2019-03-15,S2A,S2A_18QYF_20190315_0_L2A,0.9915,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2019-03-30,S2B,S2B_18QYF_20190330_0_L2A,0.9543,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2019-04-04,S2A,S2A_18QYF_20190404_0_L2A,0.9723,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2019-04-09,S2B,S2B_18QYF_20190409_0_L2A,0.9558,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2019-04-14,S2A,S2A_18QYF_20190414_1_L2A,0.9937,ok,usable,5.0,0,5,0.0
+Port-au-Prince,port_au_prince_main,2019-04-19,S2B,S2B_18QYF_20190419_0_L2A,0.9708,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2019-04-24,S2A,S2A_18QYF_20190424_1_L2A,0.9994,ok,usable,5.0,1,6,1.0
+Port-au-Prince,port_au_prince_main,2019-05-14,S2A,S2A_18QYF_20190514_1_L2A,0.997,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2019-05-19,S2B,S2B_18QYF_20190519_0_L2A,0.8756,ok,cloudy,3.0,,,1.0
+Port-au-Prince,port_au_prince_main,2019-06-03,S2A,S2A_18QYF_20190603_0_L2A,0.9244,ok,usable,1.0,2,3,1.0
+Port-au-Prince,port_au_prince_main,2019-06-08,S2B,S2B_18QYF_20190608_0_L2A,0.9939,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2019-06-18,S2B,S2B_18QYF_20190618_1_L2A,0.9972,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2019-06-23,S2A,S2A_18QYF_20190623_1_L2A,0.9999,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2019-07-03,S2A,S2A_18QYF_20190703_1_L2A,1.0,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2019-07-13,S2A,S2A_18QYF_20190713_1_L2A,0.9946,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2019-08-22,S2A,S2A_18QYF_20190822_0_L2A,0.9843,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2019-08-27,S2B,S2B_18QYF_20190827_1_L2A,1.0,ok,usable,0.0,2,2,0.0
+Port-au-Prince,port_au_prince_main,2019-09-06,S2B,S2B_18QYF_20190906_0_L2A,0.9469,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2019-09-11,S2A,S2A_18QYF_20190911_0_L2A,0.9865,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2019-09-16,S2B,S2B_18QYF_20190916_0_L2A,0.9404,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2019-10-06,S2B,S2B_18QYF_20191006_1_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2019-10-11,S2A,S2A_18QYF_20191011_1_L2A,0.9999,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2019-10-16,S2B,S2B_18QYF_20191016_0_L2A,0.9804,ok,usable,2.0,2,4,0.0
+Port-au-Prince,port_au_prince_main,2019-10-26,S2B,S2B_18QYF_20191026_1_L2A,0.9977,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2019-10-31,S2A,S2A_18QYF_20191031_0_L2A,0.9647,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2019-11-05,S2B,S2B_18QYF_20191105_1_L2A,0.9942,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2019-11-10,S2A,S2A_18QYF_20191110_1_L2A,0.9989,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2019-11-15,S2B,S2B_18QYF_20191115_0_L2A,0.9779,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2019-11-30,S2A,S2A_18QYF_20191130_1_L2A,0.9991,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2019-12-05,S2B,S2B_18QYF_20191205_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2019-12-10,S2A,S2A_18QYF_20191210_1_L2A,0.9996,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2019-12-20,S2A,S2A_18QYF_20191220_1_L2A,0.9994,ok,usable,3.0,1,4,0.0
+Port-au-Prince,port_au_prince_main,2019-12-30,S2A,S2A_18QYF_20191230_1_L2A,0.9994,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2020-01-04,S2B,S2B_18QYF_20200104_1_L2A,0.9998,ok,usable,0.0,2,2,0.0
+Port-au-Prince,port_au_prince_main,2020-01-09,S2A,S2A_18QYF_20200109_1_L2A,0.9989,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-01-14,S2B,S2B_18QYF_20200114_1_L2A,0.9998,ok,usable,5.0,1,6,0.0
+Port-au-Prince,port_au_prince_main,2020-01-19,S2A,S2A_18QYF_20200119_1_L2A,0.9987,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2020-01-24,S2B,S2B_18QYF_20200124_0_L2A,0.935,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2020-01-29,S2A,S2A_18QYF_20200129_0_L2A,0.9788,ok,usable,11.0,0,11,0.0
+Port-au-Prince,port_au_prince_main,2020-02-08,S2A,S2A_18QYF_20200208_1_L2A,0.9992,ok,usable,7.0,0,7,1.0
+Port-au-Prince,port_au_prince_main,2020-02-13,S2B,S2B_18QYF_20200213_1_L2A,0.9994,ok,usable,5.0,2,7,1.0
+Port-au-Prince,port_au_prince_main,2020-02-18,S2A,S2A_18QYF_20200218_1_L2A,0.999,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2020-02-23,S2B,S2B_18QYF_20200223_0_L2A,0.949,ok,usable,5.0,0,5,0.0
+Port-au-Prince,port_au_prince_main,2020-02-28,S2A,S2A_18QYF_20200228_1_L2A,0.9988,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2020-03-04,S2B,S2B_18QYF_20200304_1_L2A,0.9977,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-03-09,S2A,S2A_18QYF_20200309_0_L2A,0.9071,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2020-03-14,S2B,S2B_18QYF_20200314_1_L2A,0.9917,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2020-03-19,S2A,S2A_18QYF_20200319_1_L2A,0.9994,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2020-03-24,S2B,S2B_18QYF_20200324_0_L2A,0.9757,ok,usable,4.0,2,6,0.0
+Port-au-Prince,port_au_prince_main,2020-03-29,S2A,S2A_18QYF_20200329_1_L2A,0.9969,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-04-03,S2B,S2B_18QYF_20200403_1_L2A,0.8712,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2020-04-08,S2A,S2A_18QYF_20200408_0_L2A,0.9941,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2020-04-13,S2B,S2B_18QYF_20200413_0_L2A,0.9922,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2020-04-18,S2A,S2A_18QYF_20200418_1_L2A,0.9981,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2020-04-23,S2B,S2B_18QYF_20200423_0_L2A,0.9507,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2020-04-28,S2A,S2A_18QYF_20200428_1_L2A,0.9934,ok,usable,5.0,1,6,1.0
+Port-au-Prince,port_au_prince_main,2020-05-03,S2B,S2B_18QYF_20200503_0_L2A,0.9614,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2020-05-23,S2B,S2B_18QYF_20200523_1_L2A,0.9047,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2020-06-02,S2B,S2B_18QYF_20200602_1_L2A,0.9993,ok,usable,4.0,1,5,0.0
+Port-au-Prince,port_au_prince_main,2020-06-07,S2A,S2A_18QYF_20200607_1_L2A,0.9988,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2020-06-12,S2B,S2B_18QYF_20200612_0_L2A,0.8763,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-06-22,S2B,S2B_18QYF_20200622_1_L2A,0.9833,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2020-07-07,S2A,S2A_18QYF_20200707_1_L2A,0.9988,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2020-07-12,S2B,S2B_18QYF_20200712_1_L2A,0.9984,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2020-07-22,S2B,S2B_18QYF_20200722_0_L2A,0.8905,ok,usable,0.0,3,3,1.0
+Port-au-Prince,port_au_prince_main,2020-07-27,S2A,S2A_18QYF_20200727_1_L2A,0.9989,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2020-08-01,S2B,S2B_18QYF_20200801_1_L2A,0.9922,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2020-08-06,S2A,S2A_18QYF_20200806_1_L2A,0.9982,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2020-08-16,S2A,S2A_18QYF_20200816_0_L2A,0.9195,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2020-08-21,S2B,S2B_18QYF_20200821_1_L2A,0.9895,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2020-09-15,S2A,S2A_18QYF_20200915_0_L2A,0.9725,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-09-20,S2B,S2B_18QYF_20200920_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-09-25,S2A,S2A_18QYF_20200925_3_L2A,1.0,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2020-10-10,S2B,S2B_18QYF_20201010_1_L2A,0.9994,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2020-10-15,S2A,S2A_18QYF_20201015_1_L2A,0.9788,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2020-10-25,S2A,S2A_18QYF_20201025_0_L2A,0.8524,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2020-11-19,S2B,S2B_18QYF_20201119_0_L2A,0.9556,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-11-29,S2B,S2B_18QYF_20201129_1_L2A,0.9989,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-12-04,S2A,S2A_18QYF_20201204_1_L2A,0.9991,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2020-12-14,S2A,S2A_18QYF_20201214_0_L2A,0.9942,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2020-12-19,S2B,S2B_18QYF_20201219_0_L2A,0.9514,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2020-12-24,S2A,S2A_18QYF_20201224_1_L2A,0.9992,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2020-12-29,S2B,S2B_18QYF_20201229_1_L2A,0.9916,ok,usable,1.0,2,3,0.0
+Port-au-Prince,port_au_prince_main,2021-01-03,S2A,S2A_18QYF_20210103_1_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2021-01-13,S2A,S2A_18QYF_20210113_1_L2A,0.9986,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2021-01-23,S2A,S2A_18QYF_20210123_1_L2A,0.9993,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2021-01-28,S2B,S2B_18QYF_20210128_1_L2A,0.9998,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-02-07,S2B,S2B_18QYF_20210207_1_L2A,0.9983,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2021-02-12,S2A,S2A_18QYF_20210212_1_L2A,0.9974,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2021-02-17,S2B,S2B_18QYF_20210217_1_L2A,0.9983,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2021-02-22,S2A,S2A_18QYF_20210222_1_L2A,0.9994,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2021-02-27,S2B,S2B_18QYF_20210227_1_L2A,0.9983,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2021-03-04,S2A,S2A_18QYF_20210304_1_L2A,0.9975,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2021-03-19,S2B,S2B_18QYF_20210319_2_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2021-03-24,S2A,S2A_18QYF_20210324_2_L2A,0.9951,ok,usable,5.0,1,6,1.0
+Port-au-Prince,port_au_prince_main,2021-03-29,S2B,S2B_18QYF_20210329_1_L2A,0.9977,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2021-04-18,S2B,S2B_18QYF_20210418_2_L2A,1.0,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2021-04-23,S2A,S2A_18QYF_20210423_0_L2A,0.9334,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-04-28,S2B,S2B_18QYF_20210428_2_L2A,1.0,ok,usable,5.0,0,5,0.0
+Port-au-Prince,port_au_prince_main,2021-05-03,S2A,S2A_18QYF_20210503_1_L2A,0.9968,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2021-05-13,S2A,S2A_18QYF_20210513_1_L2A,0.9959,ok,usable,4.0,1,5,0.0
+Port-au-Prince,port_au_prince_main,2021-05-18,S2B,S2B_18QYF_20210518_0_L2A,0.9213,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-05-23,S2A,S2A_18QYF_20210523_1_L2A,0.9978,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2021-06-02,S2A,S2A_18QYF_20210602_0_L2A,0.9595,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2021-06-07,S2B,S2B_18QYF_20210607_1_L2A,0.9977,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2021-06-12,S2A,S2A_18QYF_20210612_2_L2A,0.9748,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-06-27,S2B,S2B_18QYF_20210627_0_L2A,0.8663,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2021-07-07,S2B,S2B_18QYF_20210707_1_L2A,0.9975,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-07-17,S2B,S2B_18QYF_20210717_1_L2A,0.9918,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2021-07-22,S2A,S2A_18QYF_20210722_0_L2A,0.8872,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2021-07-27,S2B,S2B_18QYF_20210727_0_L2A,0.9774,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2021-08-01,S2A,S2A_18QYF_20210801_1_L2A,0.9278,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2021-08-06,S2B,S2B_18QYF_20210806_1_L2A,0.9907,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2021-08-21,S2A,S2A_18QYF_20210821_0_L2A,0.9106,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2021-09-05,S2B,S2B_18QYF_20210905_1_L2A,0.9988,ok,usable,6.0,0,6,1.0
+Port-au-Prince,port_au_prince_main,2021-09-10,S2A,S2A_18QYF_20210910_0_L2A,0.9521,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2021-09-15,S2B,S2B_18QYF_20210915_0_L2A,0.8939,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2021-09-25,S2B,S2B_18QYF_20210925_0_L2A,0.9226,ok,usable,1.0,2,3,1.0
+Port-au-Prince,port_au_prince_main,2021-09-30,S2A,S2A_18QYF_20210930_1_L2A,0.9999,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2021-10-05,S2B,S2B_18QYF_20211005_1_L2A,0.9969,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2021-10-10,S2A,S2A_18QYF_20211010_1_L2A,0.9989,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-10-15,S2B,S2B_18QYF_20211015_0_L2A,0.8902,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-10-20,S2A,S2A_18QYF_20211020_0_L2A,0.9328,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2021-10-25,S2B,S2B_18QYF_20211025_1_L2A,0.9989,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2021-10-30,S2A,S2A_18QYF_20211030_1_L2A,0.9999,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2021-11-04,S2B,S2B_18QYF_20211104_3_L2A,0.9985,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2021-11-14,S2B,S2B_18QYF_20211114_1_L2A,0.911,ok,cloudy,0.0,,,1.0
+Port-au-Prince,port_au_prince_main,2021-11-19,S2A,S2A_18QYF_20211119_1_L2A,0.9999,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2021-11-24,S2B,S2B_18QYF_20211124_0_L2A,0.9911,ok,usable,4.0,2,6,1.0
+Port-au-Prince,port_au_prince_main,2021-12-09,S2A,S2A_18QYF_20211209_1_L2A,0.9999,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2021-12-14,S2B,S2B_18QYF_20211214_1_L2A,0.9994,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2021-12-19,S2A,S2A_18QYF_20211219_1_L2A,0.999,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2021-12-29,S2A,S2A_18QYF_20211229_1_L2A,0.999,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2022-01-03,S2B,S2B_18QYF_20220103_0_L2A,0.9969,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2022-01-13,S2B,S2B_18QYF_20220113_0_L2A,0.9936,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2022-01-18,S2A,S2A_18QYF_20220118_0_L2A,0.9932,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2022-01-23,S2B,S2B_18QYF_20220123_0_L2A,0.997,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2022-01-28,S2A,S2A_18QYF_20220128_0_L2A,0.9991,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2022-02-07,S2A,S2A_18QYF_20220207_0_L2A,0.9943,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2022-02-12,S2B,S2B_18QYF_20220212_0_L2A,0.9978,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2022-02-17,S2A,S2A_18QYF_20220217_0_L2A,0.9941,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2022-02-22,S2B,S2B_18QYF_20220222_0_L2A,0.9989,ok,usable,4.0,0,4,0.0
+Port-au-Prince,port_au_prince_main,2022-02-27,S2A,S2A_18QYF_20220227_1_L2A,0.9944,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2022-03-04,S2B,S2B_18QYF_20220304_0_L2A,0.9711,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2022-03-09,S2A,S2A_18QYF_20220309_0_L2A,0.9988,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2022-03-14,S2B,S2B_18QYF_20220314_0_L2A,0.9977,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2022-03-19,S2A,S2A_18QYF_20220319_1_L2A,0.9966,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2022-03-24,S2B,S2B_18QYF_20220324_0_L2A,0.9947,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2022-04-03,S2B,S2B_18QYF_20220403_0_L2A,0.9033,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2022-04-08,S2A,S2A_18QYF_20220408_0_L2A,0.9995,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2022-04-13,S2B,S2B_18QYF_20220413_0_L2A,0.9641,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2022-05-03,S2B,S2B_18QYF_20220503_0_L2A,0.9972,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2022-05-08,S2A,S2A_18QYF_20220508_0_L2A,0.9979,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2022-05-23,S2B,S2B_18QYF_20220523_0_L2A,0.9061,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2022-06-07,S2A,S2A_18QYF_20220607_0_L2A,0.9412,ok,usable,1.0,2,3,1.0
+Port-au-Prince,port_au_prince_main,2022-06-17,S2A,S2A_18QYF_20220617_0_L2A,0.9917,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2022-06-27,S2A,S2A_18QYF_20220627_0_L2A,0.8781,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2022-07-02,S2B,S2B_18QYF_20220702_0_L2A,0.9939,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2022-07-17,S2A,S2A_18QYF_20220717_0_L2A,0.9953,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2022-08-01,S2B,S2B_18QYF_20220801_0_L2A,0.9961,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2022-08-11,S2B,S2B_18QYF_20220811_0_L2A,0.9282,ok,usable,1.0,2,3,1.0
+Port-au-Prince,port_au_prince_main,2022-08-16,S2A,S2A_18QYF_20220816_0_L2A,0.9845,ok,usable,5.0,2,7,1.0
+Port-au-Prince,port_au_prince_main,2022-08-26,S2A,S2A_18QYF_20220826_0_L2A,0.9997,ok,usable,5.0,0,5,1.0
+Port-au-Prince,port_au_prince_main,2022-09-10,S2B,S2B_18QYF_20220910_0_L2A,0.9996,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2022-09-15,S2A,S2A_18QYF_20220915_0_L2A,0.977,ok,usable,3.0,3,6,1.0
+Port-au-Prince,port_au_prince_main,2022-09-25,S2A,S2A_18QYF_20220925_0_L2A,0.9978,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2022-09-30,S2B,S2B_18QYF_20220930_0_L2A,0.999,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2022-10-10,S2B,S2B_18QYF_20221010_0_L2A,0.9996,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2022-10-15,S2A,S2A_18QYF_20221015_0_L2A,0.9833,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2022-11-04,S2A,S2A_18QYF_20221104_0_L2A,0.8657,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2022-11-09,S2B,S2B_18QYF_20221109_1_L2A,0.9984,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2022-11-14,S2A,S2A_18QYF_20221114_0_L2A,0.9904,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2022-11-24,S2A,S2A_18QYF_20221124_0_L2A,0.9956,ok,usable,4.0,1,5,1.0
+Port-au-Prince,port_au_prince_main,2022-11-29,S2B,S2B_18QYF_20221129_0_L2A,0.9986,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2022-12-04,S2A,S2A_18QYF_20221204_0_L2A,0.994,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2022-12-09,S2B,S2B_18QYF_20221209_0_L2A,0.9992,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2022-12-14,S2A,S2A_18QYF_20221214_0_L2A,0.999,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2022-12-19,S2B,S2B_18QYF_20221219_0_L2A,0.9991,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2022-12-24,S2A,S2A_18QYF_20221224_0_L2A,0.9988,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2022-12-29,S2B,S2B_18QYF_20221229_0_L2A,0.9988,ok,usable,2.0,2,4,0.0
+Port-au-Prince,port_au_prince_main,2023-01-03,S2A,S2A_18QYF_20230103_0_L2A,0.9984,ok,usable,3.0,1,4,0.0
+Port-au-Prince,port_au_prince_main,2023-01-08,S2B,S2B_18QYF_20230108_0_L2A,0.9986,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2023-01-13,S2A,S2A_18QYF_20230113_0_L2A,0.9305,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2023-01-18,S2B,S2B_18QYF_20230118_0_L2A,0.9986,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2023-01-23,S2A,S2A_18QYF_20230123_0_L2A,0.9957,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2023-01-28,S2B,S2B_18QYF_20230128_0_L2A,0.9991,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2023-02-02,S2A,S2A_18QYF_20230202_0_L2A,0.9999,ok,usable,3.0,2,5,0.0
+Port-au-Prince,port_au_prince_main,2023-02-07,S2B,S2B_18QYF_20230207_0_L2A,0.9986,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2023-02-12,S2A,S2A_18QYF_20230212_0_L2A,0.9972,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2023-02-17,S2B,S2B_18QYF_20230217_0_L2A,0.9979,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2023-02-22,S2A,S2A_18QYF_20230222_0_L2A,0.9994,ok,usable,4.0,1,5,1.0
+Port-au-Prince,port_au_prince_main,2023-02-27,S2B,S2B_18QYF_20230227_0_L2A,0.9519,ok,usable,2.0,3,5,0.0
+Port-au-Prince,port_au_prince_main,2023-03-09,S2B,S2B_18QYF_20230309_0_L2A,0.9999,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2023-03-14,S2A,S2A_18QYF_20230314_0_L2A,1.0,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2023-03-19,S2B,S2B_18QYF_20230319_0_L2A,0.9987,ok,usable,5.0,0,5,1.0
+Port-au-Prince,port_au_prince_main,2023-03-24,S2A,S2A_18QYF_20230324_0_L2A,0.9638,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2023-03-29,S2B,S2B_18QYF_20230329_0_L2A,0.9822,ok,usable,1.0,2,3,0.0
+Port-au-Prince,port_au_prince_main,2023-04-03,S2A,S2A_18QYF_20230403_0_L2A,0.9982,ok,usable,7.0,0,7,1.0
+Port-au-Prince,port_au_prince_main,2023-04-08,S2B,S2B_18QYF_20230408_0_L2A,0.9994,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2023-04-23,S2A,S2A_18QYF_20230423_0_L2A,0.9999,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2023-05-03,S2A,S2A_18QYF_20230503_0_L2A,0.8511,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2023-05-08,S2B,S2B_18QYF_20230508_0_L2A,0.9978,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2023-05-28,S2B,S2B_18QYF_20230528_0_L2A,0.9903,ok,usable,1.0,2,3,0.0
+Port-au-Prince,port_au_prince_main,2023-06-22,S2A,S2A_18QYF_20230622_0_L2A,0.9874,ok,usable,3.0,1,4,0.0
+Port-au-Prince,port_au_prince_main,2023-06-27,S2B,S2B_18QYF_20230627_0_L2A,0.9846,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2023-07-07,S2B,S2B_18QYF_20230707_0_L2A,0.9987,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2023-07-17,S2B,S2B_18QYF_20230717_0_L2A,0.9968,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2023-07-22,S2A,S2A_18QYF_20230722_0_L2A,0.9795,ok,usable,4.0,2,6,1.0
+Port-au-Prince,port_au_prince_main,2023-08-06,S2B,S2B_18QYF_20230806_0_L2A,0.9962,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2023-08-16,S2B,S2B_18QYF_20230816_0_L2A,0.9989,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2023-08-21,S2A,S2A_18QYF_20230821_0_L2A,0.9992,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2023-08-26,S2B,S2B_18QYF_20230826_0_L2A,0.9637,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2023-08-31,S2A,S2A_18QYF_20230831_0_L2A,0.9971,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2023-09-05,S2B,S2B_18QYF_20230905_0_L2A,0.9063,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2023-09-10,S2A,S2A_18QYF_20230910_0_L2A,0.9999,ok,usable,3.0,2,5,0.0
+Port-au-Prince,port_au_prince_main,2023-09-15,S2B,S2B_18QYF_20230915_0_L2A,0.9999,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2023-09-20,S2A,S2A_18QYF_20230920_0_L2A,0.908,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2023-09-30,S2A,S2A_18QYF_20230930_1_L2A,0.9603,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2023-10-10,S2A,S2A_18QYF_20231010_0_L2A,0.9983,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2023-10-20,S2A,S2A_18QYF_20231020_0_L2A,0.8905,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2023-11-04,S2B,S2B_18QYF_20231104_0_L2A,0.9987,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2023-11-09,S2A,S2A_18QYF_20231109_0_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2023-11-14,S2B,S2B_18QYF_20231114_0_L2A,0.9982,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2023-11-24,S2B,S2B_18QYF_20231124_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2023-11-29,S2A,S2A_18QYF_20231129_0_L2A,0.9993,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2023-12-24,S2B,S2B_18QYF_20231224_0_L2A,0.9821,ok,usable,0.0,1,1,0.0
+Port-au-Prince,port_au_prince_main,2023-12-29,S2A,S2A_18QYF_20231229_0_L2A,0.999,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2024-01-03,S2B,S2B_18QYF_20240103_0_L2A,0.9595,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2024-01-08,S2A,S2A_18QYF_20240108_0_L2A,0.9994,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2024-01-13,S2B,S2B_18QYF_20240113_0_L2A,0.998,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2024-01-18,S2A,S2A_18QYF_20240118_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2024-01-23,S2B,S2B_18QYF_20240123_0_L2A,0.998,ok,usable,0.0,2,2,0.0
+Port-au-Prince,port_au_prince_main,2024-01-28,S2A,S2A_18QYF_20240128_0_L2A,0.9817,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2024-02-12,S2B,S2B_18QYF_20240212_0_L2A,0.999,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2024-02-17,S2A,S2A_18QYF_20240217_0_L2A,0.9993,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2024-02-22,S2B,S2B_18QYF_20240222_0_L2A,0.9872,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2024-02-27,S2A,S2A_18QYF_20240227_0_L2A,0.9989,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2024-03-03,S2B,S2B_18QYF_20240303_0_L2A,0.9995,ok,usable,4.0,0,4,0.0
+Port-au-Prince,port_au_prince_main,2024-03-08,S2A,S2A_18QYF_20240308_0_L2A,0.9409,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2024-03-13,S2B,S2B_18QYF_20240313_0_L2A,0.9983,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2024-03-18,S2A,S2A_18QYF_20240318_0_L2A,0.9975,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2024-03-28,S2A,S2A_18QYF_20240328_0_L2A,0.9164,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2024-04-02,S2B,S2B_18QYF_20240402_0_L2A,0.9999,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2024-04-07,S2A,S2A_18QYF_20240407_0_L2A,0.9951,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2024-04-12,S2B,S2B_18QYF_20240412_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2024-04-17,S2A,S2A_18QYF_20240417_0_L2A,0.9922,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2024-04-22,S2B,S2B_18QYF_20240422_0_L2A,0.9698,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2024-05-07,S2A,S2A_18QYF_20240507_0_L2A,0.9261,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2024-05-17,S2A,S2A_18QYF_20240517_0_L2A,0.9987,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2024-06-06,S2A,S2A_18QYF_20240606_0_L2A,0.9994,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2024-06-11,S2B,S2B_18QYF_20240611_0_L2A,0.9978,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2024-07-01,S2B,S2B_18QYF_20240701_0_L2A,0.971,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2024-07-16,S2A,S2A_18QYF_20240716_0_L2A,0.9253,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2024-07-21,S2B,S2B_18QYF_20240721_0_L2A,0.9987,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2024-07-31,S2B,S2B_18QYF_20240731_0_L2A,0.994,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2024-08-05,S2A,S2A_18QYF_20240805_0_L2A,0.9988,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2024-08-10,S2B,S2B_18QYF_20240810_0_L2A,0.9988,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2024-08-20,S2B,S2B_18QYF_20240820_0_L2A,0.9997,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2024-08-25,S2A,S2A_18QYF_20240825_0_L2A,0.9956,ok,usable,5.0,2,7,1.0
+Port-au-Prince,port_au_prince_main,2024-08-30,S2B,S2B_18QYF_20240830_0_L2A,0.9991,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2024-09-09,S2B,S2B_18QYF_20240909_0_L2A,0.9999,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2024-10-04,S2A,S2A_18QYF_20241004_0_L2A,0.9335,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2024-10-14,S2A,S2A_18QYF_20241014_0_L2A,0.9988,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2024-11-03,S2A,S2A_18QYF_20241103_0_L2A,0.9826,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2024-11-13,S2A,S2A_18QYF_20241113_0_L2A,0.9771,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2024-11-18,S2B,S2B_18QYF_20241118_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2024-12-03,S2A,S2A_18QYF_20241203_0_L2A,0.9205,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2024-12-08,S2B,S2B_18QYF_20241208_0_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2024-12-13,S2A,S2A_18QYF_20241213_0_L2A,0.9998,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2024-12-13,S2C,S2C_18QYF_20241213_1_L2A,0.9994,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2024-12-18,S2B,S2B_18QYF_20241218_0_L2A,0.9998,ok,usable,7.0,1,8,1.0
+Port-au-Prince,port_au_prince_main,2024-12-28,S2B,S2B_18QYF_20241228_0_L2A,0.9986,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-01-02,S2A,S2A_18QYF_20250102_0_L2A,0.999,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-01-12,S2A,S2A_18QYF_20250112_0_L2A,0.9995,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-01-17,S2B,S2B_18QYF_20250117_0_L2A,0.9998,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2025-01-27,S2B,S2B_18QYF_20250127_0_L2A,0.9999,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2025-02-01,S2C,S2C_18QYF_20250201_0_L2A,0.9994,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2025-02-06,S2B,S2B_18QYF_20250206_0_L2A,0.9774,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2025-02-11,S2C,S2C_18QYF_20250211_0_L2A,0.9986,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-02-16,S2B,S2B_18QYF_20250216_0_L2A,1.0,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2025-02-21,S2C,S2C_18QYF_20250221_0_L2A,0.9261,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2025-03-15,S2A,S2A_18QYF_20250315_0_L2A,1.0,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2025-03-18,S2B,S2B_18QYF_20250318_0_L2A,1.0,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-03-23,S2C,S2C_18QYF_20250323_0_L2A,0.984,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2025-04-02,S2C,S2C_18QYF_20250402_0_L2A,0.8969,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2025-04-04,S2A,S2A_18QYF_20250404_0_L2A,0.9977,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2025-04-07,S2B,S2B_18QYF_20250407_0_L2A,1.0,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2025-04-17,S2B,S2B_18QYF_20250417_0_L2A,0.95,no_imagery,,,,,
+Port-au-Prince,port_au_prince_main,2025-04-22,S2C,S2C_18QYF_20250422_0_L2A,0.9995,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2025-04-24,S2A,S2A_18QYF_20250424_0_L2A,0.9961,ok,usable,3.0,2,5,0.0
+Port-au-Prince,port_au_prince_main,2025-04-27,S2B,S2B_18QYF_20250427_1_L2A,1.0,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2025-05-07,S2B,S2B_18QYF_20250507_0_L2A,0.9307,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2025-06-01,S2C,S2C_18QYF_20250601_0_L2A,0.9693,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-06-03,S2A,S2A_18QYF_20250603_0_L2A,0.9991,ok,usable,0.0,0,0,1.0
+Port-au-Prince,port_au_prince_main,2025-07-01,S2C,S2C_18QYF_20250701_0_L2A,0.9428,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2025-07-06,S2B,S2B_18QYF_20250706_1_L2A,0.995,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-07-13,S2A,S2A_18QYF_20250713_0_L2A,0.9573,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2025-07-16,S2B,S2B_18QYF_20250716_0_L2A,0.9462,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2025-07-21,S2C,S2C_18QYF_20250721_0_L2A,0.9252,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2025-07-26,S2B,S2B_18QYF_20250726_0_L2A,0.9376,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2025-07-31,S2C,S2C_18QYF_20250731_0_L2A,0.9975,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2025-08-05,S2B,S2B_18QYF_20250805_0_L2A,0.998,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2025-08-15,S2B,S2B_18QYF_20250815_0_L2A,0.9993,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2025-08-20,S2C,S2C_18QYF_20250820_0_L2A,0.8703,ok,usable,0.0,2,2,1.0
+Port-au-Prince,port_au_prince_main,2025-08-22,S2A,S2A_18QYF_20250822_0_L2A,0.9999,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2025-08-25,S2B,S2B_18QYF_20250825_0_L2A,1.0,ok,usable,2.0,2,4,1.0
+Port-au-Prince,port_au_prince_main,2025-08-30,S2C,S2C_18QYF_20250830_0_L2A,0.9395,ok,usable,1.0,5,6,1.0
+Port-au-Prince,port_au_prince_main,2025-09-09,S2C,S2C_18QYF_20250909_0_L2A,0.9227,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2025-09-14,S2B,S2B_18QYF_20250914_0_L2A,0.9817,no_imagery,,,,,
+Port-au-Prince,port_au_prince_main,2025-09-19,S2C,S2C_18QYF_20250919_0_L2A,1.0,ok,usable,1.0,1,2,0.0
+Port-au-Prince,port_au_prince_main,2025-10-01,S2A,S2A_18QYF_20251001_0_L2A,0.9999,no_imagery,,,,,
+Port-au-Prince,port_au_prince_main,2025-10-04,S2B,S2B_18QYF_20251004_0_L2A,0.9999,ok,usable,2.0,0,2,0.0
+Port-au-Prince,port_au_prince_main,2025-10-14,S2B,S2B_18QYF_20251014_0_L2A,0.9995,ok,usable,2.0,1,3,0.0
+Port-au-Prince,port_au_prince_main,2025-10-19,S2C,S2C_18QYF_20251019_0_L2A,0.9956,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2025-11-03,S2B,S2B_18QYF_20251103_1_L2A,0.9999,ok,usable,5.0,0,5,1.0
+Port-au-Prince,port_au_prince_main,2025-11-08,S2C,S2C_18QYF_20251108_1_L2A,0.9999,ok,usable,5.0,1,6,1.0
+Port-au-Prince,port_au_prince_main,2025-11-13,S2B,S2B_18QYF_20251113_0_L2A,0.9998,ok,usable,5.0,1,6,0.0
+Port-au-Prince,port_au_prince_main,2025-11-18,S2C,S2C_18QYF_20251118_0_L2A,0.9731,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2025-11-23,S2B,S2B_18QYF_20251123_1_L2A,0.8948,ok,usable,2.0,2,4,1.0
+Port-au-Prince,port_au_prince_main,2025-11-28,S2C,S2C_18QYF_20251128_0_L2A,0.9998,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2025-11-30,S2A,S2A_18QYF_20251130_0_L2A,0.9974,ok,usable,3.0,2,5,1.0
+Port-au-Prince,port_au_prince_main,2025-12-03,S2B,S2B_18QYF_20251203_0_L2A,0.9892,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2025-12-08,S2C,S2C_18QYF_20251208_0_L2A,0.9903,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2025-12-13,S2B,S2B_18QYF_20251213_0_L2A,0.9996,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2025-12-18,S2C,S2C_18QYF_20251218_0_L2A,0.9987,ok,usable,0.0,1,1,1.0
+Port-au-Prince,port_au_prince_main,2025-12-20,S2A,S2A_18QYF_20251220_0_L2A,0.9991,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2025-12-23,S2B,S2B_18QYF_20251223_0_L2A,0.9995,ok,usable,12.0,0,12,1.0
+Port-au-Prince,port_au_prince_main,2025-12-28,S2C,S2C_18QYF_20251228_0_L2A,0.9994,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2026-01-02,S2B,S2B_18QYF_20260102_0_L2A,0.9998,ok,usable,5.0,0,5,1.0
+Port-au-Prince,port_au_prince_main,2026-01-07,S2C,S2C_18QYF_20260107_0_L2A,0.9989,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2026-01-09,S2A,S2A_18QYF_20260109_0_L2A,0.9989,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2026-01-17,S2C,S2C_18QYF_20260117_0_L2A,0.9999,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2026-01-22,S2B,S2B_18QYF_20260122_0_L2A,0.9999,ok,usable,6.0,1,7,1.0
+Port-au-Prince,port_au_prince_main,2026-02-06,S2C,S2C_18QYF_20260206_0_L2A,0.9455,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2026-02-11,S2B,S2B_18QYF_20260211_0_L2A,0.9993,ok,usable,3.0,0,3,0.0
+Port-au-Prince,port_au_prince_main,2026-02-16,S2C,S2C_18QYF_20260216_0_L2A,0.9995,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2026-02-26,S2C,S2C_18QYF_20260226_0_L2A,0.9111,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2026-03-03,S2B,S2B_18QYF_20260303_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2026-03-10,S2A,S2A_18QYF_20260310_0_L2A,0.9031,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2026-03-18,S2C,S2C_18QYF_20260318_0_L2A,0.9504,ok,usable,5.0,2,7,1.0
+Port-au-Prince,port_au_prince_main,2026-03-20,S2A,S2A_18QYF_20260320_0_L2A,0.9625,ok,usable,4.0,1,5,1.0
+Port-au-Prince,port_au_prince_main,2026-03-23,S2B,S2B_18QYF_20260323_0_L2A,0.9999,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2026-04-02,S2B,S2B_18QYF_20260402_0_L2A,0.965,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2026-04-09,S2A,S2A_18QYF_20260409_0_L2A,0.9,ok,usable,10.0,0,10,1.0
+Port-au-Prince,port_au_prince_main,2026-04-12,S2B,S2B_18QYF_20260412_0_L2A,0.8826,ok,usable,3.0,3,6,1.0
+Port-au-Prince,port_au_prince_main,2026-04-17,S2C,S2C_18QYF_20260417_0_L2A,0.984,ok,usable,3.0,1,4,0.0
+Port-au-Prince,port_au_prince_main,2026-04-27,S2C,S2C_18QYF_20260427_0_L2A,0.9339,ok,usable,6.0,1,7,1.0
+Port-au-Prince,port_au_prince_main,2026-04-29,S2A,S2A_18QYF_20260429_1_L2A,0.9409,ok,usable,8.0,1,9,1.0
+Port-au-Prince,port_au_prince_main,2026-05-02,S2B,S2B_18QYF_20260502_0_L2A,0.9987,ok,usable,11.0,0,11,1.0
+Port-au-Prince,port_au_prince_main,2026-05-07,S2C,S2C_18QYF_20260507_0_L2A,0.966,ok,usable,7.0,1,8,1.0
+Port-au-Prince,port_au_prince_main,2026-05-17,S2C,S2C_18QYF_20260517_0_L2A,0.8528,ok,usable,5.0,2,7,0.0
+Port-au-Prince,port_au_prince_main,2026-06-01,S2B,S2B_18QYF_20260601_0_L2A,0.972,ok,usable,5.0,0,5,0.0
+Port-au-Prince,port_au_prince_main,2026-06-11,S2B,S2B_18QYF_20260611_0_L2A,0.9669,ok,usable,3.0,1,4,0.0
+Port-au-Prince,port_au_prince_main,2026-06-26,S2C,S2C_18QYF_20260626_0_L2A,1.0,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2026-07-01,S2B,S2B_18QYF_20260701_0_L2A,0.9352,ok,usable,6.0,0,6,1.0
+Port-au-Prince,port_au_prince_main,2026-07-11,S2B,S2B_18QYF_20260711_0_L2A,0.9989,ok,usable,1.0,0,1,1.0
+Port-au-Prince,port_au_prince_main,2026-07-16,S2C,S2C_18QYF_20260716_0_L2A,0.9988,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2026-07-28,S2A,S2A_18QYF_20260728_0_L2A,0.9999,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2026-07-31,S2B,S2B_18QYF_20260731_0_L2A,0.9976,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2026-08-05,S2C,S2C_18QYF_20260805_0_L2A,0.9647,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2026-08-10,S2B,S2B_18QYF_20260810_1_L2A,0.9973,ok,usable,3.0,1,4,1.0
+Port-au-Prince,port_au_prince_main,2026-08-15,S2C,S2C_18QYF_20260815_1_L2A,0.9999,ok,usable,8.0,0,8,1.0
+Port-au-Prince,port_au_prince_main,2026-08-17,S2A,S2A_18QYF_20260817_0_L2A,0.9991,ok,usable,1.0,1,2,1.0
+Port-au-Prince,port_au_prince_main,2026-08-30,S2B,S2B_18QYF_20260830_0_L2A,0.8835,ok,usable,4.0,1,5,1.0
+Port-au-Prince,port_au_prince_main,2026-09-14,S2C,S2C_18QYF_20260914_0_L2A,1.0,ok,usable,2.0,1,3,1.0
+Port-au-Prince,port_au_prince_main,2026-09-19,S2B,S2B_18QYF_20260919_0_L2A,1.0,ok,usable,4.0,0,4,1.0
+Port-au-Prince,port_au_prince_main,2026-09-24,S2C,S2C_18QYF_20260924_0_L2A,0.8981,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2026-09-26,S2A,S2A_18QYF_20260926_0_L2A,0.9702,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2026-10-16,S2A,S2A_18QYF_20261016_0_L2A,0.9909,ok,usable,5.0,0,5,1.0
+Port-au-Prince,port_au_prince_main,2026-10-24,S2C,S2C_18QYF_20261024_0_L2A,0.8739,ok,usable,3.0,0,3,1.0
+Port-au-Prince,port_au_prince_main,2026-10-29,S2B,S2B_18QYF_20261029_1_L2A,0.9889,ok,usable,1.0,0,1,0.0
+Port-au-Prince,port_au_prince_main,2026-11-08,S2B,S2B_18QYF_20261108_0_L2A,0.9604,ok,usable,3.0,1,4,0.0
+Port-au-Prince,port_au_prince_main,2026-11-18,S2B,S2B_18QYF_20261118_1_L2A,0.8575,ok,usable,2.0,0,2,1.0
+Port-au-Prince,port_au_prince_main,2026-11-23,S2C,S2C_18QYF_20261123_0_L2A,0.9994,ok,usable,5.0,0,5,1.0
+Port-au-Prince,port_au_prince_main,2026-11-25,S2A,S2A_18QYF_20261125_0_L2A,0.9967,ok,usable,4.0,0,4,0.0
+Port-au-Prince,port_au_prince_main,2026-11-28,S2B,S2B_18QYF_20261128_0_L2A,0.9995,ok,usable,0.0,0,0,0.0
+Port-au-Prince,port_au_prince_main,2026-12-03,S2C,S2C_18QYF_20261203_1_L2A,0.998,ok,usable,5.0,0,5,0.0
+Port-au-Prince,port_au_prince_main,2026-12-08,S2B,S2B_18QYF_20261208_0_L2A,0.9999,ok,usable,3.0,0,3,1.0
+Port Lafito,port_lafito,2017-01-04,S2A,S2A_18QYF_20170104_0_L2A,0.9891,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2017-01-24,S2A,S2A_18QYF_20170124_0_L2A,0.9071,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2017-02-13,S2A,S2A_18QYF_20170213_0_L2A,0.9721,ok,usable,1.0,2,3,0.0
+Port Lafito,port_lafito,2017-03-05,S2A,S2A_18QYF_20170305_0_L2A,0.8693,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2017-03-25,S2A,S2A_18QYF_20170325_0_L2A,0.9884,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2017-04-14,S2A,S2A_18QYF_20170414_0_L2A,0.9867,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2017-05-04,S2A,S2A_18QYF_20170504_0_L2A,0.9842,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2017-05-24,S2A,S2A_18QYF_20170524_0_L2A,0.9824,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2017-06-13,S2A,S2A_18QYF_20170613_0_L2A,0.9855,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2017-07-03,S2A,S2A_18QYF_20170703_0_L2A,0.8598,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2017-07-18,S2B,S2B_18QYF_20170718_0_L2A,0.9771,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2017-07-23,S2A,S2A_18QYF_20170723_0_L2A,0.8746,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2017-08-07,S2B,S2B_18QYF_20170807_0_L2A,0.9646,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2017-08-12,S2A,S2A_18QYF_20170812_0_L2A,0.9581,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2017-08-27,S2B,S2B_18QYF_20170827_0_L2A,0.9454,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2017-10-11,S2A,S2A_18QYF_20171011_0_L2A,0.9811,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2017-10-26,S2B,S2B_18QYF_20171026_0_L2A,0.9806,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2017-11-20,S2A,S2A_18QYF_20171120_0_L2A,0.8737,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2017-12-05,S2B,S2B_18QYF_20171205_0_L2A,0.9895,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2017-12-10,S2A,S2A_18QYF_20171210_0_L2A,0.989,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2017-12-15,S2B,S2B_18QYF_20171215_0_L2A,0.9885,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2017-12-25,S2B,S2B_18QYF_20171225_0_L2A,0.9905,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2017-12-30,S2A,S2A_18QYF_20171230_0_L2A,0.983,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-01-14,S2B,S2B_18QYF_20180114_0_L2A,0.9945,ok,usable,2.0,1,3,0.0
+Port Lafito,port_lafito,2018-01-24,S2B,S2B_18QYF_20180124_0_L2A,0.9938,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-02-03,S2B,S2B_18QYF_20180203_0_L2A,0.9904,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-02-08,S2A,S2A_18QYF_20180208_0_L2A,0.9888,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-02-13,S2B,S2B_18QYF_20180213_0_L2A,0.983,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-02-18,S2A,S2A_18QYF_20180218_1_L2A,0.9996,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-02-23,S2B,S2B_18QYF_20180223_0_L2A,0.9815,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-02-28,S2A,S2A_18QYF_20180228_2_L2A,0.987,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-03-05,S2B,S2B_18QYF_20180305_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-03-10,S2A,S2A_18QYF_20180310_0_L2A,0.9646,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-03-20,S2A,S2A_18QYF_20180320_0_L2A,0.986,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-03-25,S2B,S2B_18QYF_20180325_0_L2A,0.9651,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-03-30,S2A,S2A_18QYF_20180330_1_L2A,0.9993,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2018-04-04,S2B,S2B_18QYF_20180404_0_L2A,0.9894,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-04-09,S2A,S2A_18QYF_20180409_0_L2A,0.9872,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2018-04-14,S2B,S2B_18QYF_20180414_0_L2A,0.9553,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-04-19,S2A,S2A_18QYF_20180419_1_L2A,0.9939,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-04-24,S2B,S2B_18QYF_20180424_0_L2A,0.8661,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2018-04-29,S2A,S2A_18QYF_20180429_0_L2A,0.8856,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-05-09,S2A,S2A_18QYF_20180509_0_L2A,0.9049,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2018-05-19,S2A,S2A_18QYF_20180519_0_L2A,0.894,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-05-24,S2B,S2B_18QYF_20180524_0_L2A,0.9833,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-06-08,S2A,S2A_18QYF_20180608_1_L2A,0.9903,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-06-18,S2A,S2A_18QYF_20180618_3_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-06-23,S2B,S2B_18QYF_20180623_1_L2A,0.9957,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-06-28,S2A,S2A_18QYF_20180628_1_L2A,0.8747,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-07-03,S2B,S2B_18QYF_20180703_0_L2A,0.8568,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-07-18,S2A,S2A_18QYF_20180718_0_L2A,0.9105,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-07-23,S2B,S2B_18QYF_20180723_1_L2A,0.9993,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-08-07,S2A,S2A_18QYF_20180807_1_L2A,0.9915,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-08-12,S2B,S2B_18QYF_20180812_0_L2A,0.9488,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2018-08-17,S2A,S2A_18QYF_20180817_1_L2A,0.9951,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-08-22,S2B,S2B_18QYF_20180822_1_L2A,0.9946,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-09-06,S2A,S2A_18QYF_20180906_1_L2A,0.9912,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-09-26,S2A,S2A_18QYF_20180926_0_L2A,0.9824,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-10-11,S2B,S2B_18QYF_20181011_0_L2A,0.9833,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-10-16,S2A,S2A_18QYF_20181016_1_L2A,0.9999,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2018-10-21,S2B,S2B_18QYF_20181021_1_L2A,0.9998,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2018-10-26,S2A,S2A_18QYF_20181026_0_L2A,0.9869,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-10-31,S2B,S2B_18QYF_20181031_0_L2A,0.941,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-11-05,S2A,S2A_18QYF_20181105_0_L2A,0.9906,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-11-10,S2B,S2B_18QYF_20181110_0_L2A,0.9908,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-11-15,S2A,S2A_18QYF_20181115_0_L2A,0.9866,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-11-20,S2B,S2B_18QYF_20181120_0_L2A,0.9935,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-11-25,S2A,S2A_18QYF_20181125_0_L2A,0.9184,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2018-12-05,S2A,S2A_18QYF_20181205_0_L2A,0.989,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-12-10,S2B,S2B_18QYF_20181210_0_L2A,0.9899,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-12-15,S2A,S2A_18QYF_20181215_0_L2A,0.9869,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-12-20,S2B,S2B_18QYF_20181220_0_L2A,0.9873,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-12-25,S2A,S2A_18QYF_20181225_0_L2A,0.9889,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2018-12-30,S2B,S2B_18QYF_20181230_1_L2A,0.9997,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-01-04,S2A,S2A_18QYF_20190104_0_L2A,0.9874,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-01-09,S2B,S2B_18QYF_20190109_0_L2A,0.9943,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-01-14,S2A,S2A_18QYF_20190114_0_L2A,0.9895,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-01-19,S2B,S2B_18QYF_20190119_0_L2A,0.9893,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-01-24,S2A,S2A_18QYF_20190124_0_L2A,0.9869,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-02-03,S2A,S2A_18QYF_20190203_0_L2A,0.9891,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-02-08,S2B,S2B_18QYF_20190208_0_L2A,0.981,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-02-13,S2A,S2A_18QYF_20190213_0_L2A,0.9872,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-02-18,S2B,S2B_18QYF_20190218_0_L2A,0.99,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2019-03-05,S2A,S2A_18QYF_20190305_0_L2A,0.9901,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-03-10,S2B,S2B_18QYF_20190310_0_L2A,0.913,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2019-03-15,S2A,S2A_18QYF_20190315_0_L2A,0.9048,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-03-20,S2B,S2B_18QYF_20190320_0_L2A,0.9922,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2019-03-25,S2A,S2A_18QYF_20190325_0_L2A,0.9529,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-03-30,S2B,S2B_18QYF_20190330_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-04-04,S2A,S2A_18QYF_20190404_0_L2A,0.9677,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-04-09,S2B,S2B_18QYF_20190409_1_L2A,0.9956,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-04-19,S2B,S2B_18QYF_20190419_1_L2A,0.9967,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-04-24,S2A,S2A_18QYF_20190424_1_L2A,0.9991,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2019-05-14,S2A,S2A_18QYF_20190514_1_L2A,0.9932,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-06-03,S2A,S2A_18QYF_20190603_1_L2A,0.9997,ok,usable,2.0,0,2,0.0
+Port Lafito,port_lafito,2019-06-08,S2B,S2B_18QYF_20190608_1_L2A,0.9996,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-06-13,S2A,S2A_18QYF_20190613_1_L2A,0.9951,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2019-06-18,S2B,S2B_18QYF_20190618_1_L2A,0.9944,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-06-23,S2A,S2A_18QYF_20190623_1_L2A,0.9997,ok,usable,3.0,1,4,0.0
+Port Lafito,port_lafito,2019-06-28,S2B,S2B_18QYF_20190628_1_L2A,0.8859,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-07-03,S2A,S2A_18QYF_20190703_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-07-08,S2B,S2B_18QYF_20190708_0_L2A,0.8584,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-07-13,S2A,S2A_18QYF_20190713_1_L2A,0.9913,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-07-18,S2B,S2B_18QYF_20190718_0_L2A,0.9026,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-08-02,S2A,S2A_18QYF_20190802_1_L2A,0.9904,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-08-22,S2A,S2A_18QYF_20190822_0_L2A,0.9631,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-08-27,S2B,S2B_18QYF_20190827_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-09-01,S2A,S2A_18QYF_20190901_1_L2A,0.9907,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-09-06,S2B,S2B_18QYF_20190906_1_L2A,0.9879,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-09-11,S2A,S2A_18QYF_20190911_1_L2A,0.9986,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-09-16,S2B,S2B_18QYF_20190916_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-10-06,S2B,S2B_18QYF_20191006_1_L2A,0.9985,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2019-10-11,S2A,S2A_18QYF_20191011_1_L2A,0.9989,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-10-16,S2B,S2B_18QYF_20191016_1_L2A,0.999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-10-31,S2A,S2A_18QYF_20191031_0_L2A,0.9548,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-11-05,S2B,S2B_18QYF_20191105_1_L2A,0.9918,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-11-10,S2A,S2A_18QYF_20191110_1_L2A,0.9986,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-11-15,S2B,S2B_18QYF_20191115_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-11-20,S2A,S2A_18QYF_20191120_1_L2A,0.9619,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-11-30,S2A,S2A_18QYF_20191130_0_L2A,0.8917,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2019-12-05,S2B,S2B_18QYF_20191205_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-12-10,S2A,S2A_18QYF_20191210_1_L2A,0.9999,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2019-12-20,S2A,S2A_18QYF_20191220_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-12-25,S2B,S2B_18QYF_20191225_0_L2A,0.8859,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2019-12-30,S2A,S2A_18QYF_20191230_1_L2A,0.9831,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-01-04,S2B,S2B_18QYF_20200104_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-01-09,S2A,S2A_18QYF_20200109_1_L2A,0.996,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-01-14,S2B,S2B_18QYF_20200114_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-01-19,S2A,S2A_18QYF_20200119_1_L2A,0.9985,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-01-24,S2B,S2B_18QYF_20200124_1_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-01-29,S2A,S2A_18QYF_20200129_1_L2A,0.9985,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-02-08,S2A,S2A_18QYF_20200208_1_L2A,0.9976,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-02-13,S2B,S2B_18QYF_20200213_1_L2A,0.9997,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-02-18,S2A,S2A_18QYF_20200218_1_L2A,0.9997,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-02-28,S2A,S2A_18QYF_20200228_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-03-04,S2B,S2B_18QYF_20200304_1_L2A,0.9968,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-03-09,S2A,S2A_18QYF_20200309_1_L2A,0.9902,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-03-14,S2B,S2B_18QYF_20200314_1_L2A,0.9924,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-03-19,S2A,S2A_18QYF_20200319_1_L2A,0.999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-03-24,S2B,S2B_18QYF_20200324_0_L2A,0.8628,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-03-29,S2A,S2A_18QYF_20200329_1_L2A,0.9972,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2020-04-03,S2B,S2B_18QYF_20200403_1_L2A,0.9993,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-04-08,S2A,S2A_18QYF_20200408_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-04-13,S2B,S2B_18QYF_20200413_1_L2A,0.9986,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-04-18,S2A,S2A_18QYF_20200418_1_L2A,0.995,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-04-23,S2B,S2B_18QYF_20200423_1_L2A,0.9963,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-05-03,S2B,S2B_18QYF_20200503_0_L2A,0.8915,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-05-08,S2A,S2A_18QYF_20200508_1_L2A,0.9958,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-05-13,S2B,S2B_18QYF_20200513_1_L2A,0.9803,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-05-18,S2A,S2A_18QYF_20200518_1_L2A,0.9943,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-06-02,S2B,S2B_18QYF_20200602_0_L2A,0.8974,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2020-06-07,S2A,S2A_18QYF_20200607_1_L2A,0.9817,ok,usable,2.0,1,3,0.0
+Port Lafito,port_lafito,2020-06-17,S2A,S2A_18QYF_20200617_1_L2A,0.9867,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2020-06-22,S2B,S2B_18QYF_20200622_1_L2A,0.9988,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-07-02,S2B,S2B_18QYF_20200702_2_L2A,1.0,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2020-07-07,S2A,S2A_18QYF_20200707_1_L2A,0.9963,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2020-07-12,S2B,S2B_18QYF_20200712_1_L2A,0.9997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-07-17,S2A,S2A_18QYF_20200717_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-07-22,S2B,S2B_18QYF_20200722_0_L2A,0.954,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-07-27,S2A,S2A_18QYF_20200727_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-08-01,S2B,S2B_18QYF_20200801_1_L2A,0.9893,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-08-06,S2A,S2A_18QYF_20200806_1_L2A,0.9955,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2020-08-21,S2B,S2B_18QYF_20200821_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-08-26,S2A,S2A_18QYF_20200826_1_L2A,0.9924,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-09-10,S2B,S2B_18QYF_20200910_0_L2A,0.9926,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-09-15,S2A,S2A_18QYF_20200915_1_L2A,0.999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-09-20,S2B,S2B_18QYF_20200920_1_L2A,0.9948,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2020-09-25,S2A,S2A_18QYF_20200925_3_L2A,0.9974,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2020-10-10,S2B,S2B_18QYF_20201010_1_L2A,0.9983,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-10-15,S2A,S2A_18QYF_20201015_1_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2020-10-25,S2A,S2A_18QYF_20201025_1_L2A,0.9761,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2020-12-04,S2A,S2A_18QYF_20201204_0_L2A,0.9878,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2020-12-14,S2A,S2A_18QYF_20201214_0_L2A,0.9695,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2020-12-19,S2B,S2B_18QYF_20201219_0_L2A,0.9357,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2020-12-24,S2A,S2A_18QYF_20201224_1_L2A,0.9989,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2020-12-29,S2B,S2B_18QYF_20201229_0_L2A,0.905,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2021-01-03,S2A,S2A_18QYF_20210103_1_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-01-08,S2B,S2B_18QYF_20210108_1_L2A,0.9844,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-01-13,S2A,S2A_18QYF_20210113_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-01-23,S2A,S2A_18QYF_20210123_0_L2A,0.9626,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-01-28,S2B,S2B_18QYF_20210128_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-02-07,S2B,S2B_18QYF_20210207_1_L2A,0.9983,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2021-02-12,S2A,S2A_18QYF_20210212_1_L2A,0.998,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2021-02-17,S2B,S2B_18QYF_20210217_0_L2A,0.9574,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2021-02-22,S2A,S2A_18QYF_20210222_1_L2A,0.9998,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2021-02-27,S2B,S2B_18QYF_20210227_1_L2A,0.9967,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2021-03-04,S2A,S2A_18QYF_20210304_0_L2A,0.8826,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2021-03-14,S2A,S2A_18QYF_20210314_0_L2A,0.981,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-03-19,S2B,S2B_18QYF_20210319_1_L2A,0.9973,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-03-24,S2A,S2A_18QYF_20210324_1_L2A,0.9786,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2021-03-29,S2B,S2B_18QYF_20210329_1_L2A,0.993,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-04-18,S2B,S2B_18QYF_20210418_2_L2A,0.9992,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-04-23,S2A,S2A_18QYF_20210423_2_L2A,0.9975,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-04-28,S2B,S2B_18QYF_20210428_2_L2A,0.9973,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-05-03,S2A,S2A_18QYF_20210503_0_L2A,0.9227,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-05-13,S2A,S2A_18QYF_20210513_0_L2A,0.9318,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-05-18,S2B,S2B_18QYF_20210518_1_L2A,0.9973,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-05-23,S2A,S2A_18QYF_20210523_1_L2A,0.9984,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-06-02,S2A,S2A_18QYF_20210602_1_L2A,0.996,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-06-07,S2B,S2B_18QYF_20210607_1_L2A,0.9819,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2021-06-12,S2A,S2A_18QYF_20210612_2_L2A,0.998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-06-17,S2B,S2B_18QYF_20210617_1_L2A,0.997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-06-27,S2B,S2B_18QYF_20210627_1_L2A,0.9981,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-07-02,S2A,S2A_18QYF_20210702_1_L2A,0.9948,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-07-07,S2B,S2B_18QYF_20210707_0_L2A,0.992,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-07-17,S2B,S2B_18QYF_20210717_1_L2A,0.9967,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-07-22,S2A,S2A_18QYF_20210722_1_L2A,0.9959,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-07-27,S2B,S2B_18QYF_20210727_1_L2A,0.9911,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-08-01,S2A,S2A_18QYF_20210801_0_L2A,0.8605,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-08-06,S2B,S2B_18QYF_20210806_1_L2A,0.9937,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-08-11,S2A,S2A_18QYF_20210811_0_L2A,0.8946,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-08-21,S2A,S2A_18QYF_20210821_1_L2A,0.9937,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-08-31,S2A,S2A_18QYF_20210831_1_L2A,0.9855,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-09-05,S2B,S2B_18QYF_20210905_1_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-09-10,S2A,S2A_18QYF_20210910_1_L2A,0.9818,ok,usable,1.0,2,3,0.0
+Port Lafito,port_lafito,2021-09-15,S2B,S2B_18QYF_20210915_0_L2A,0.9198,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-09-25,S2B,S2B_18QYF_20210925_1_L2A,0.997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-09-30,S2A,S2A_18QYF_20210930_1_L2A,0.9964,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-10-05,S2B,S2B_18QYF_20211005_1_L2A,0.9966,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-10-10,S2A,S2A_18QYF_20211010_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-10-20,S2A,S2A_18QYF_20211020_0_L2A,0.9787,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-10-25,S2B,S2B_18QYF_20211025_1_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-10-30,S2A,S2A_18QYF_20211030_1_L2A,0.9986,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-11-04,S2B,S2B_18QYF_20211104_3_L2A,0.9999,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2021-11-19,S2A,S2A_18QYF_20211119_1_L2A,1.0,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2021-11-24,S2B,S2B_18QYF_20211124_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-12-04,S2B,S2B_18QYF_20211204_0_L2A,0.9653,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2021-12-09,S2A,S2A_18QYF_20211209_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-12-14,S2B,S2B_18QYF_20211214_1_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2021-12-29,S2A,S2A_18QYF_20211229_1_L2A,0.9969,ok,usable,2.0,0,2,0.0
+Port Lafito,port_lafito,2022-01-03,S2B,S2B_18QYF_20220103_0_L2A,0.9934,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2022-01-13,S2B,S2B_18QYF_20220113_0_L2A,0.9916,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-01-18,S2A,S2A_18QYF_20220118_0_L2A,0.9891,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-01-23,S2B,S2B_18QYF_20220123_0_L2A,0.9915,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-01-28,S2A,S2A_18QYF_20220128_0_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-02-07,S2A,S2A_18QYF_20220207_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-02-12,S2B,S2B_18QYF_20220212_0_L2A,0.9979,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-02-17,S2A,S2A_18QYF_20220217_0_L2A,0.9965,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-02-22,S2B,S2B_18QYF_20220222_0_L2A,0.972,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-02-27,S2A,S2A_18QYF_20220227_1_L2A,0.9949,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-03-04,S2B,S2B_18QYF_20220304_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-03-09,S2A,S2A_18QYF_20220309_0_L2A,0.9921,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2022-03-14,S2B,S2B_18QYF_20220314_0_L2A,0.9985,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-03-19,S2A,S2A_18QYF_20220319_1_L2A,0.9897,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-04-03,S2B,S2B_18QYF_20220403_0_L2A,0.9939,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2022-04-08,S2A,S2A_18QYF_20220408_0_L2A,0.9918,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-04-13,S2B,S2B_18QYF_20220413_0_L2A,0.9963,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-05-03,S2B,S2B_18QYF_20220503_0_L2A,0.9975,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-05-08,S2A,S2A_18QYF_20220508_0_L2A,0.9987,ok,usable,2.0,1,3,0.0
+Port Lafito,port_lafito,2022-05-23,S2B,S2B_18QYF_20220523_0_L2A,0.9997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-05-28,S2A,S2A_18QYF_20220528_0_L2A,0.9677,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-06-02,S2B,S2B_18QYF_20220602_0_L2A,0.9529,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-06-07,S2A,S2A_18QYF_20220607_0_L2A,0.9946,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-06-22,S2B,S2B_18QYF_20220622_0_L2A,0.9518,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-06-27,S2A,S2A_18QYF_20220627_0_L2A,0.9984,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-07-02,S2B,S2B_18QYF_20220702_0_L2A,0.989,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-07-07,S2A,S2A_18QYF_20220707_0_L2A,0.9888,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-07-17,S2A,S2A_18QYF_20220717_0_L2A,0.9941,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-07-27,S2A,S2A_18QYF_20220727_0_L2A,0.9304,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-08-01,S2B,S2B_18QYF_20220801_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-08-11,S2B,S2B_18QYF_20220811_0_L2A,0.9951,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-08-16,S2A,S2A_18QYF_20220816_0_L2A,0.996,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-08-26,S2A,S2A_18QYF_20220826_0_L2A,0.9884,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-09-25,S2A,S2A_18QYF_20220925_0_L2A,0.9949,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-09-30,S2B,S2B_18QYF_20220930_0_L2A,0.9999,ok,usable,2.0,2,4,0.0
+Port Lafito,port_lafito,2022-10-05,S2A,S2A_18QYF_20221005_0_L2A,0.9453,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-10-10,S2B,S2B_18QYF_20221010_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-11-04,S2A,S2A_18QYF_20221104_0_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-11-09,S2B,S2B_18QYF_20221109_0_L2A,0.9977,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-11-24,S2A,S2A_18QYF_20221124_0_L2A,0.8906,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-11-29,S2B,S2B_18QYF_20221129_0_L2A,0.9974,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-12-04,S2A,S2A_18QYF_20221204_0_L2A,0.9547,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2022-12-09,S2B,S2B_18QYF_20221209_0_L2A,0.9985,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-12-14,S2A,S2A_18QYF_20221214_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2022-12-19,S2B,S2B_18QYF_20221219_0_L2A,0.9999,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2022-12-24,S2A,S2A_18QYF_20221224_0_L2A,0.9999,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2022-12-29,S2B,S2B_18QYF_20221229_0_L2A,0.9976,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-01-03,S2A,S2A_18QYF_20230103_0_L2A,0.9713,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-01-08,S2B,S2B_18QYF_20230108_0_L2A,1.0,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2023-01-13,S2A,S2A_18QYF_20230113_0_L2A,0.9993,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-01-18,S2B,S2B_18QYF_20230118_0_L2A,0.9981,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-01-23,S2A,S2A_18QYF_20230123_0_L2A,0.9975,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-01-28,S2B,S2B_18QYF_20230128_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-02-02,S2A,S2A_18QYF_20230202_0_L2A,0.9999,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2023-02-07,S2B,S2B_18QYF_20230207_0_L2A,0.8896,ok,usable,1.0,1,2,0.0
+Port Lafito,port_lafito,2023-02-12,S2A,S2A_18QYF_20230212_0_L2A,0.9986,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-02-22,S2A,S2A_18QYF_20230222_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-02-27,S2B,S2B_18QYF_20230227_0_L2A,0.9997,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-03-04,S2A,S2A_18QYF_20230304_0_L2A,0.996,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-03-09,S2B,S2B_18QYF_20230309_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-03-14,S2A,S2A_18QYF_20230314_0_L2A,0.9969,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-03-19,S2B,S2B_18QYF_20230319_0_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-03-24,S2A,S2A_18QYF_20230324_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-03-29,S2B,S2B_18QYF_20230329_0_L2A,0.9956,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-04-03,S2A,S2A_18QYF_20230403_0_L2A,0.9914,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-04-08,S2B,S2B_18QYF_20230408_0_L2A,0.9946,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-04-23,S2A,S2A_18QYF_20230423_0_L2A,0.9995,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2023-05-13,S2A,S2A_18QYF_20230513_0_L2A,0.9388,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-05-18,S2B,S2B_18QYF_20230518_0_L2A,0.9968,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-05-23,S2A,S2A_18QYF_20230523_0_L2A,1.0,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2023-05-28,S2B,S2B_18QYF_20230528_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-06-12,S2A,S2A_18QYF_20230612_0_L2A,0.9964,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-06-22,S2A,S2A_18QYF_20230622_0_L2A,0.9945,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-06-27,S2B,S2B_18QYF_20230627_0_L2A,0.9999,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2023-07-07,S2B,S2B_18QYF_20230707_0_L2A,0.999,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2023-07-12,S2A,S2A_18QYF_20230712_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-07-17,S2B,S2B_18QYF_20230717_0_L2A,0.9751,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2023-07-22,S2A,S2A_18QYF_20230722_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-08-01,S2A,S2A_18QYF_20230801_0_L2A,0.8791,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-08-06,S2B,S2B_18QYF_20230806_0_L2A,0.9882,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-08-16,S2B,S2B_18QYF_20230816_0_L2A,0.9944,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-08-21,S2A,S2A_18QYF_20230821_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-08-26,S2B,S2B_18QYF_20230826_0_L2A,0.9963,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-09-05,S2B,S2B_18QYF_20230905_0_L2A,0.992,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-09-10,S2A,S2A_18QYF_20230910_0_L2A,0.9955,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-09-15,S2B,S2B_18QYF_20230915_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-09-20,S2A,S2A_18QYF_20230920_0_L2A,0.9614,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-09-25,S2B,S2B_18QYF_20230925_0_L2A,0.9922,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-09-30,S2A,S2A_18QYF_20230930_1_L2A,0.9956,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-10-10,S2A,S2A_18QYF_20231010_0_L2A,0.9192,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-10-15,S2B,S2B_18QYF_20231015_0_L2A,0.9996,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-10-20,S2A,S2A_18QYF_20231020_0_L2A,0.9991,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-10-25,S2B,S2B_18QYF_20231025_0_L2A,0.9495,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-10-30,S2A,S2A_18QYF_20231030_0_L2A,0.9978,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2023-11-04,S2B,S2B_18QYF_20231104_0_L2A,0.998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-11-09,S2A,S2A_18QYF_20231109_0_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2023-11-14,S2B,S2B_18QYF_20231114_0_L2A,0.9982,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-11-24,S2B,S2B_18QYF_20231124_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-11-29,S2A,S2A_18QYF_20231129_0_L2A,0.9997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2023-12-09,S2A,S2A_18QYF_20231209_0_L2A,0.9347,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2023-12-29,S2A,S2A_18QYF_20231229_0_L2A,0.9981,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-01-08,S2A,S2A_18QYF_20240108_0_L2A,0.9879,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-01-13,S2B,S2B_18QYF_20240113_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-01-18,S2A,S2A_18QYF_20240118_0_L2A,0.9997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-01-23,S2B,S2B_18QYF_20240123_0_L2A,0.9987,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-01-28,S2A,S2A_18QYF_20240128_0_L2A,0.997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-02-12,S2B,S2B_18QYF_20240212_0_L2A,0.9996,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-02-17,S2A,S2A_18QYF_20240217_0_L2A,0.9993,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-02-22,S2B,S2B_18QYF_20240222_0_L2A,0.9987,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-02-27,S2A,S2A_18QYF_20240227_0_L2A,0.9742,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-03-03,S2B,S2B_18QYF_20240303_0_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-03-08,S2A,S2A_18QYF_20240308_0_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-03-13,S2B,S2B_18QYF_20240313_0_L2A,0.9668,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-03-18,S2A,S2A_18QYF_20240318_0_L2A,0.9937,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-03-23,S2B,S2B_18QYF_20240323_0_L2A,0.9917,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-03-28,S2A,S2A_18QYF_20240328_0_L2A,0.9993,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-04-02,S2B,S2B_18QYF_20240402_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-04-07,S2A,S2A_18QYF_20240407_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-04-12,S2B,S2B_18QYF_20240412_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-04-17,S2A,S2A_18QYF_20240417_0_L2A,0.927,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-04-22,S2B,S2B_18QYF_20240422_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-05-07,S2A,S2A_18QYF_20240507_0_L2A,0.9698,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-05-12,S2B,S2B_18QYF_20240512_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-05-17,S2A,S2A_18QYF_20240517_0_L2A,0.9986,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-06-06,S2A,S2A_18QYF_20240606_0_L2A,0.9978,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-06-11,S2B,S2B_18QYF_20240611_0_L2A,0.9937,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-07-01,S2B,S2B_18QYF_20240701_0_L2A,0.9976,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-07-11,S2B,S2B_18QYF_20240711_0_L2A,0.9988,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-07-21,S2B,S2B_18QYF_20240721_0_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-07-31,S2B,S2B_18QYF_20240731_0_L2A,0.9935,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-08-05,S2A,S2A_18QYF_20240805_0_L2A,0.8826,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-08-10,S2B,S2B_18QYF_20240810_0_L2A,0.9627,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-08-15,S2A,S2A_18QYF_20240815_0_L2A,0.9993,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-08-20,S2B,S2B_18QYF_20240820_0_L2A,0.9994,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-08-25,S2A,S2A_18QYF_20240825_0_L2A,0.9971,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-08-30,S2B,S2B_18QYF_20240830_0_L2A,0.9543,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-09-04,S2A,S2A_18QYF_20240904_0_L2A,0.9928,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-09-09,S2B,S2B_18QYF_20240909_0_L2A,0.8739,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-09-14,S2A,S2A_18QYF_20240914_1_L2A,0.8727,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-09-19,S2B,S2B_18QYF_20240919_0_L2A,0.9176,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-10-04,S2A,S2A_18QYF_20241004_0_L2A,0.9949,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-10-19,S2B,S2B_18QYF_20241019_0_L2A,0.9989,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2024-11-03,S2A,S2A_18QYF_20241103_0_L2A,0.9498,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-11-18,S2B,S2B_18QYF_20241118_0_L2A,0.9993,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2024-12-08,S2B,S2B_18QYF_20241208_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-12-13,S2A,S2A_18QYF_20241213_0_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-12-13,S2C,S2C_18QYF_20241213_1_L2A,0.9998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2024-12-18,S2B,S2B_18QYF_20241218_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-01-02,S2A,S2A_18QYF_20250102_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-01-07,S2B,S2B_18QYF_20250107_0_L2A,0.9673,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-01-12,S2A,S2A_18QYF_20250112_0_L2A,0.998,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-01-17,S2B,S2B_18QYF_20250117_0_L2A,0.9688,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-01-22,S2C,S2C_18QYF_20250122_0_L2A,0.8643,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-01-27,S2B,S2B_18QYF_20250127_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-02-01,S2C,S2C_18QYF_20250201_0_L2A,0.997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-02-06,S2B,S2B_18QYF_20250206_0_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-02-11,S2C,S2C_18QYF_20250211_0_L2A,0.9985,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-02-16,S2B,S2B_18QYF_20250216_0_L2A,0.996,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-03-08,S2B,S2B_18QYF_20250308_0_L2A,0.9992,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-03-15,S2A,S2A_18QYF_20250315_0_L2A,0.9992,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-03-18,S2B,S2B_18QYF_20250318_0_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-03-23,S2C,S2C_18QYF_20250323_0_L2A,0.9886,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-04-02,S2C,S2C_18QYF_20250402_0_L2A,0.9885,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-04-04,S2A,S2A_18QYF_20250404_0_L2A,0.9938,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-04-07,S2B,S2B_18QYF_20250407_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-04-17,S2B,S2B_18QYF_20250417_0_L2A,0.9971,no_imagery,,,,,
+Port Lafito,port_lafito,2025-04-22,S2C,S2C_18QYF_20250422_0_L2A,0.9883,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-04-24,S2A,S2A_18QYF_20250424_0_L2A,0.9992,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-04-27,S2B,S2B_18QYF_20250427_0_L2A,0.9937,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-05-07,S2B,S2B_18QYF_20250507_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-05-14,S2A,S2A_18QYF_20250514_0_L2A,0.9989,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-05-17,S2B,S2B_18QYF_20250517_0_L2A,0.997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-05-27,S2B,S2B_18QYF_20250527_0_L2A,0.9964,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-06-01,S2C,S2C_18QYF_20250601_0_L2A,0.9893,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-06-03,S2A,S2A_18QYF_20250603_0_L2A,0.9988,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-06-06,S2B,S2B_18QYF_20250606_0_L2A,0.99,ok,usable,0.0,2,2,0.0
+Port Lafito,port_lafito,2025-07-11,S2C,S2C_18QYF_20250711_0_L2A,0.9778,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-07-21,S2C,S2C_18QYF_20250721_0_L2A,0.9303,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2025-07-26,S2B,S2B_18QYF_20250726_0_L2A,0.9867,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-07-31,S2C,S2C_18QYF_20250731_0_L2A,0.9825,ok,usable,0.0,3,3,0.0
+Port Lafito,port_lafito,2025-08-05,S2B,S2B_18QYF_20250805_0_L2A,0.9997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-08-15,S2B,S2B_18QYF_20250815_0_L2A,0.9469,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-08-20,S2C,S2C_18QYF_20250820_0_L2A,0.953,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2025-08-22,S2A,S2A_18QYF_20250822_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-08-25,S2B,S2B_18QYF_20250825_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-08-30,S2C,S2C_18QYF_20250830_0_L2A,0.9804,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-09-09,S2C,S2C_18QYF_20250909_0_L2A,0.9901,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-09-14,S2B,S2B_18QYF_20250914_0_L2A,0.9999,no_imagery,,,,,
+Port Lafito,port_lafito,2025-09-19,S2C,S2C_18QYF_20250919_0_L2A,0.9979,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-10-01,S2A,S2A_18QYF_20251001_0_L2A,0.9998,no_imagery,,,,,
+Port Lafito,port_lafito,2025-10-04,S2B,S2B_18QYF_20251004_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-10-14,S2B,S2B_18QYF_20251014_0_L2A,0.9999,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2025-10-19,S2C,S2C_18QYF_20251019_0_L2A,0.9992,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-10-21,S2A,S2A_18QYF_20251021_0_L2A,0.9983,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-11-03,S2B,S2B_18QYF_20251103_1_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-11-08,S2C,S2C_18QYF_20251108_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-11-13,S2B,S2B_18QYF_20251113_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-11-18,S2C,S2C_18QYF_20251118_0_L2A,0.8819,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-11-28,S2C,S2C_18QYF_20251128_0_L2A,0.8945,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-11-30,S2A,S2A_18QYF_20251130_0_L2A,0.9971,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-12-03,S2B,S2B_18QYF_20251203_0_L2A,0.989,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2025-12-08,S2C,S2C_18QYF_20251208_0_L2A,0.9988,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-12-13,S2B,S2B_18QYF_20251213_0_L2A,0.9973,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2025-12-18,S2C,S2C_18QYF_20251218_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2025-12-20,S2A,S2A_18QYF_20251220_0_L2A,0.9767,ok,usable,1.0,0,1,0.0
+Port Lafito,port_lafito,2025-12-28,S2C,S2C_18QYF_20251228_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-01-02,S2B,S2B_18QYF_20260102_0_L2A,0.9472,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-01-07,S2C,S2C_18QYF_20260107_0_L2A,0.9969,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-01-09,S2A,S2A_18QYF_20260109_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-01-12,S2B,S2B_18QYF_20260112_0_L2A,0.9799,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-01-17,S2C,S2C_18QYF_20260117_0_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-01-22,S2B,S2B_18QYF_20260122_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-02-01,S2B,S2B_18QYF_20260201_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-02-06,S2C,S2C_18QYF_20260206_0_L2A,0.9988,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-02-11,S2B,S2B_18QYF_20260211_0_L2A,0.9982,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-02-16,S2C,S2C_18QYF_20260216_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-02-21,S2B,S2B_18QYF_20260221_0_L2A,0.9997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-02-26,S2C,S2C_18QYF_20260226_0_L2A,0.9925,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-03-03,S2B,S2B_18QYF_20260303_0_L2A,1.0,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-03-10,S2A,S2A_18QYF_20260310_0_L2A,0.996,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-03-13,S2B,S2B_18QYF_20260313_0_L2A,0.9899,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-03-18,S2C,S2C_18QYF_20260318_0_L2A,0.9959,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-03-23,S2B,S2B_18QYF_20260323_0_L2A,0.9999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-04-02,S2B,S2B_18QYF_20260402_0_L2A,0.9844,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-04-09,S2A,S2A_18QYF_20260409_0_L2A,0.9769,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-04-12,S2B,S2B_18QYF_20260412_0_L2A,0.9973,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-04-17,S2C,S2C_18QYF_20260417_0_L2A,0.9998,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-04-22,S2B,S2B_18QYF_20260422_0_L2A,0.9957,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-04-27,S2C,S2C_18QYF_20260427_0_L2A,0.9966,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-04-29,S2A,S2A_18QYF_20260429_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-05-02,S2B,S2B_18QYF_20260502_0_L2A,0.9993,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-05-07,S2C,S2C_18QYF_20260507_0_L2A,0.9956,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-05-17,S2C,S2C_18QYF_20260517_0_L2A,0.9951,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-05-27,S2C,S2C_18QYF_20260527_0_L2A,0.992,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-06-01,S2B,S2B_18QYF_20260601_0_L2A,0.919,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-06-21,S2B,S2B_18QYF_20260621_0_L2A,0.9952,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-06-26,S2C,S2C_18QYF_20260626_0_L2A,0.999,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-07-01,S2B,S2B_18QYF_20260701_0_L2A,0.9995,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-07-06,S2C,S2C_18QYF_20260706_0_L2A,0.9952,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-07-16,S2C,S2C_18QYF_20260716_0_L2A,0.9881,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-07-26,S2C,S2C_18QYF_20260726_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-07-31,S2B,S2B_18QYF_20260731_0_L2A,0.9954,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-08-10,S2B,S2B_18QYF_20260810_1_L2A,0.9979,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-08-15,S2C,S2C_18QYF_20260815_1_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-08-17,S2A,S2A_18QYF_20260817_0_L2A,0.9996,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-08-20,S2B,S2B_18QYF_20260820_0_L2A,0.997,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-08-30,S2B,S2B_18QYF_20260830_0_L2A,0.9677,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-09-04,S2C,S2C_18QYF_20260904_0_L2A,0.9433,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-09-09,S2B,S2B_18QYF_20260909_0_L2A,0.9908,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-09-14,S2C,S2C_18QYF_20260914_0_L2A,0.9338,ok,cloudy,0.0,,,0.0
+Port Lafito,port_lafito,2026-09-19,S2B,S2B_18QYF_20260919_0_L2A,0.9985,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-09-26,S2A,S2A_18QYF_20260926_0_L2A,0.9997,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-10-04,S2C,S2C_18QYF_20261004_0_L2A,1.0,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-10-16,S2A,S2A_18QYF_20261016_0_L2A,0.9828,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-10-24,S2C,S2C_18QYF_20261024_0_L2A,0.9979,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-10-29,S2B,S2B_18QYF_20261029_1_L2A,0.9985,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-11-08,S2B,S2B_18QYF_20261108_0_L2A,0.9804,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-11-13,S2C,S2C_18QYF_20261113_0_L2A,0.9955,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-11-18,S2B,S2B_18QYF_20261118_1_L2A,0.9999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-11-23,S2C,S2C_18QYF_20261123_0_L2A,0.999,ok,usable,0.0,1,1,0.0
+Port Lafito,port_lafito,2026-11-28,S2B,S2B_18QYF_20261128_0_L2A,0.9894,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-12-03,S2C,S2C_18QYF_20261203_1_L2A,0.9922,ok,usable,0.0,0,0,0.0
+Port Lafito,port_lafito,2026-12-08,S2B,S2B_18QYF_20261208_0_L2A,0.9999,ok,usable,0.0,0,0,0.0

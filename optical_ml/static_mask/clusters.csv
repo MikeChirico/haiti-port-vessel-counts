@@ -1,0 +1,44 @@
+cluster_id,site,lon,lat,n_dates,occupancy,first,last,span_days,spread_m,radius_m,source,median_length_m,review_valid,review_invalid,decision
+port_lafito:0,port_lafito,-72.365569,18.693942,77,0.288,2021-10-05,2026-11-23,1875,73.4,100.0,water_flip,57,3,8,"FLAG only: often mislabelled, but reviewers found real vessels here (berth; left to the pier filter)"
+port_au_prince_main:0,port_au_prince_main,-72.368893,18.56806,175,0.694,2021-10-05,2026-11-23,1875,7.8,30.0,ai2,134,0,12,MASK: static object + often mislabelled
+cap_haitien_port:1,cap_haitien_port,-72.194843,19.758427,164,0.614,2021-10-30,2026-11-28,1855,101.5,100.0,water_flip,85,5,4,keep
+cap_haitien_port:8,cap_haitien_port,-72.185371,19.755683,129,0.483,2021-11-04,2026-06-21,1690,28.4,72.0,ai2,87,4,0,keep
+cap_haitien_port:3,cap_haitien_port,-72.19488,19.754912,89,0.333,2021-11-19,2025-02-11,1180,57.0,100.0,ai2,41,0,0,keep
+cap_haitien_port:9,cap_haitien_port,-72.188287,19.754592,24,0.09,2022-06-07,2025-04-27,1055,23.8,65.0,ai2,88,2,0,keep
+cap_haitien_port:2,cap_haitien_port,-72.197689,19.758025,16,0.06,2021-11-04,2023-08-01,635,5.4,30.0,water_flip,50,0,3,keep
+cap_haitien_port:14,cap_haitien_port,-72.185519,19.754721,15,0.056,2024-12-03,2026-02-26,450,19.9,43.0,ai2,31,0,1,keep
+cap_haitien_port:4,cap_haitien_port,-72.198627,19.75331,14,0.052,2021-11-24,2026-09-14,1755,11.5,36.0,ai2,46,0,1,keep
+cap_haitien_port:15,cap_haitien_port,-72.186981,19.755997,6,0.022,2025-07-06,2026-09-09,430,12.9,35.0,ai2,32,0,2,keep
+port_au_prince_main:1,port_au_prince_main,-72.38969,18.567122,5,0.02,2021-10-30,2026-09-24,1790,26.8,41.0,ai2,178,2,0,keep
+port_au_prince_main:2,port_au_prince_main,-72.37989,18.54586,5,0.02,2021-11-04,2026-11-23,1845,27.8,51.0,ai2,69,0,0,keep
+port_au_prince_main:3,port_au_prince_main,-72.384158,18.564374,5,0.02,2021-11-24,2026-08-15,1725,18.3,53.0,ai2,135,1,0,keep
+port_au_prince_main:8,port_au_prince_main,-72.357881,18.555492,5,0.02,2022-08-26,2025-02-06,895,23.2,49.0,ai2,117,0,0,keep
+cap_haitien_port:0,cap_haitien_port,-72.193868,19.753214,4,0.015,2021-10-25,2021-11-14,20,24.9,46.0,ai2,39,0,0,keep
+cap_haitien_port:6,cap_haitien_port,-72.187411,19.764261,4,0.015,2022-01-23,2025-01-02,1075,18.8,42.0,ai2,78,1,0,keep
+cap_haitien_port:11,cap_haitien_port,-72.187598,19.755066,4,0.015,2023-02-02,2026-04-09,1162,20.2,35.0,ai2,129,1,0,keep
+cap_haitien_port:13,cap_haitien_port,-72.189477,19.756453,4,0.015,2024-04-22,2026-06-21,790,29.3,46.0,ai2,92,0,0,keep
+port_au_prince_main:11,port_au_prince_main,-72.383271,18.544734,4,0.016,2023-04-23,2026-08-15,1210,22.1,47.0,ai2,84,0,0,keep
+port_au_prince_main:15,port_au_prince_main,-72.34995,18.564585,4,0.016,2024-12-03,2025-12-08,370,9.6,30.0,water_flip,79,0,2,keep
+cap_haitien_port:5,cap_haitien_port,-72.184389,19.75471,3,0.011,2021-12-09,2021-12-29,20,5.3,30.0,ai2,84,0,0,keep
+cap_haitien_port:7,cap_haitien_port,-72.183475,19.753834,3,0.011,2022-02-22,2022-03-04,10,14.5,30.0,ai2,81,0,0,keep
+cap_haitien_port:10,cap_haitien_port,-72.190981,19.755538,3,0.011,2022-08-21,2025-05-02,985,22.7,35.0,ai2,162,1,0,keep
+cap_haitien_port:12,cap_haitien_port,-72.188892,19.759859,3,0.011,2023-05-23,2025-09-24,855,28.5,39.0,ai2,159,0,0,keep
+cap_haitien_port:16,cap_haitien_port,-72.186321,19.756253,3,0.011,2026-03-10,2026-03-18,8,6.3,30.0,ai2,190,0,0,keep
+port_au_prince_main:7,port_au_prince_main,-72.385553,18.56388,3,0.012,2022-07-17,2026-05-17,1400,33.3,46.0,ai2,123,0,0,keep
+port_au_prince_main:9,port_au_prince_main,-72.385563,18.549784,3,0.012,2023-01-13,2026-11-23,1410,34.6,45.0,ai2,61,0,0,keep
+port_au_prince_main:10,port_au_prince_main,-72.366011,18.555205,3,0.012,2023-02-02,2025-09-09,950,26.0,37.0,ai2,130,0,0,keep
+port_au_prince_main:12,port_au_prince_main,-72.362006,18.554291,3,0.012,2022-02-07,2023-09-15,585,23.2,34.0,ai2,122,0,0,keep
+port_au_prince_main:13,port_au_prince_main,-72.370425,18.552677,3,0.012,2024-03-03,2025-01-17,320,11.2,30.0,ai2,78,0,0,keep
+port_au_prince_main:14,port_au_prince_main,-72.365161,18.552368,3,0.012,2024-01-13,2024-08-20,220,15.9,34.0,ai2,31,1,0,keep
+port_au_prince_main:16,port_au_prince_main,-72.356591,18.555545,3,0.012,2024-03-28,2025-11-28,610,20.4,37.0,ai2,127,1,0,keep
+port_au_prince_main:17,port_au_prince_main,-72.383734,18.548803,3,0.012,2024-10-04,2026-10-29,755,20.8,31.0,ai2,97,0,0,keep
+port_au_prince_main:18,port_au_prince_main,-72.391993,18.560997,3,0.012,2024-04-22,2026-07-31,830,28.9,39.0,ai2,88,0,0,keep
+port_au_prince_main:19,port_au_prince_main,-72.384519,18.564966,3,0.012,2025-10-19,2026-07-16,270,15.3,32.0,ai2,117,0,0,keep
+port_au_prince_main:20,port_au_prince_main,-72.37935,18.544415,3,0.012,2025-10-14,2026-09-19,340,23.6,39.0,ai2,60,2,0,keep
+port_au_prince_main:21,port_au_prince_main,-72.379186,18.553999,3,0.012,2026-01-22,2026-08-10,200,28.7,39.0,ai2,72,1,0,keep
+port_au_prince_main:22,port_au_prince_main,-72.391138,18.566667,3,0.012,2021-10-05,2026-08-30,1790,19.7,33.0,ai2,120,0,0,keep
+port_au_prince_main:23,port_au_prince_main,-72.392729,18.567407,3,0.012,2025-12-23,2026-10-16,297,18.7,36.0,ai2,166,1,0,keep
+port_au_prince_main:24,port_au_prince_main,-72.384481,18.566037,3,0.012,2022-02-22,2026-11-18,1730,23.1,35.0,ai2,112,0,0,keep
+port_au_prince_main:6,port_au_prince_main,-72.351145,18.556711,66,0.262,2022-01-13,2026-11-08,1760,12.4,34.0,water_flip,64,11,0,"keep (recurring berth, reviewers mostly Valid)"
+port_au_prince_main:5,port_au_prince_main,-72.353169,18.556694,56,0.222,2021-11-24,2026-06-11,1660,14.2,40.0,water_flip,72,12,2,"keep (recurring berth, reviewers mostly Valid)"
+port_au_prince_main:4,port_au_prince_main,-72.354503,18.557211,21,0.083,2021-11-24,2026-04-12,1600,6.6,30.0,water_flip,53,4,1,"keep (recurring berth, reviewers mostly Valid)"

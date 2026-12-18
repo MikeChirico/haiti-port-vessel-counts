@@ -1,0 +1,19 @@
+# The AI2 detectors, Level-1C fetch (needs GDAL's JPEG2000 driver) and the vessel size model.
+# Versions are the ones the published counts were made with. Install the torch build that suits
+# your GPU if the default doesn't.
+name: rslearn
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - rslearn==0.1.16
+      - torch==2.14.1
+      - lightning==2.6.6
+      - satlaspretrain-models==0.3.1
+      - segmentation-models-pytorch==0.5.0
+      - rasterio==1.5.2
+      - pystac-client==0.9.0
+      - pyproj
+      - pandas
+      - shapely

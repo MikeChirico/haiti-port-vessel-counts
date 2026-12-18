@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"site": "port_lafito", "note": "main commercial pier/quay, hand-identified from Sentinel-2 true color, 2026-09"}, "geometry": {"type": "Polygon", "coordinates": [[[-72.367884, 18.691963], [-72.361364, 18.691963], [-72.361364, 18.699279], [-72.367884, 18.699279], [-72.367884, 18.691963]]]}}]}

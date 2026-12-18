@@ -1,0 +1,1182 @@
+{
+  "port_au_prince_main|optical|S2A_18QYF_20251130_0_L2A|-72.3546_18.5573": {
+    "site": "port_au_prince_main",
+    "item_id": "S2A_18QYF_20251130_0_L2A",
+    "date": "2025-11-30",
+    "lon": -72.3545708862709,
+    "lat": 18.557345459674853,
+    "area_px": 8,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:28:18.747295+00:00"
+  },
+  "port_au_prince_main|optical|S2A_18QYF_20251130_0_L2A|-72.3532_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2A_18QYF_20251130_0_L2A",
+    "date": "2025-11-30",
+    "lon": -72.35318242797067,
+    "lat": 18.556733990681252,
+    "area_px": 36,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:11:34.696177+00:00"
+  },
+  "port_au_prince_main|optical|S2A_18QYF_20260429_0_L2A|-72.3533_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2A_18QYF_20260429_0_L2A",
+    "date": "2026-04-29",
+    "lon": -72.35329213741808,
+    "lat": 18.55674294862874,
+    "area_px": 47,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:28:32.588311+00:00"
+  },
+  "port_au_prince_main|optical|S2A_18QYF_20260429_1_L2A|-72.3533_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2A_18QYF_20260429_1_L2A",
+    "date": "2026-04-29",
+    "lon": -72.35329213741808,
+    "lat": 18.55674294862874,
+    "area_px": 47,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:28:35.071190+00:00"
+  },
+  "port_au_prince_main|optical|S2B_18QYF_20260701_0_L2A|-72.3539_18.557": {
+    "site": "port_au_prince_main",
+    "item_id": "S2B_18QYF_20260701_0_L2A",
+    "date": "2026-07-01",
+    "lon": -72.35385355528173,
+    "lat": 18.557045383907536,
+    "area_px": 13,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:28:50.340322+00:00"
+  },
+  "port_au_prince_main|optical|S2B_18QYF_20260611_0_L2A|-72.353_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2B_18QYF_20260611_0_L2A",
+    "date": "2026-06-11",
+    "lon": -72.35302573287284,
+    "lat": 18.556696172114705,
+    "area_px": 15,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:12:25.053198+00:00"
+  },
+  "port_au_prince_main|optical|S2B_18QYF_20260810_1_L2A|-72.35_18.5647": {
+    "site": "port_au_prince_main",
+    "item_id": "S2B_18QYF_20260810_1_L2A",
+    "date": "2026-08-10",
+    "lon": -72.34996483038566,
+    "lat": 18.564724687858956,
+    "area_px": 11,
+    "status": "skipped",
+    "reviewed_at": "2026-10-02T14:28:54.816428+00:00"
+  },
+  "port_au_prince_main|optical|S2B_18QYF_20260810_1_L2A|-72.3512_18.5568": {
+    "site": "port_au_prince_main",
+    "item_id": "S2B_18QYF_20260810_1_L2A",
+    "date": "2026-08-10",
+    "lon": -72.3512317909937,
+    "lat": 18.556779354440277,
+    "area_px": 15,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:28:58.913083+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20250919_0_L2A|-72.3537_18.5568": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20250919_0_L2A",
+    "date": "2025-09-19",
+    "lon": -72.35366966635657,
+    "lat": 18.556840001902,
+    "area_px": 41,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:13:14.636665+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20250919_0_L2A|-72.3524_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20250919_0_L2A",
+    "date": "2025-09-19",
+    "lon": -72.35236392025935,
+    "lat": 18.556740281030976,
+    "area_px": 23,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:13:16.532232+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20250919_0_L2A|-72.3512_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20250919_0_L2A",
+    "date": "2025-09-19",
+    "lon": -72.35122908972231,
+    "lat": 18.556734164697666,
+    "area_px": 26,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:29:06.298882+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20251019_0_L2A|-72.3509_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20251019_0_L2A",
+    "date": "2025-10-19",
+    "lon": -72.35086426889713,
+    "lat": 18.556717753557002,
+    "area_px": 8,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:29:08.400531+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20251108_1_L2A|-72.3511_18.5568": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20251108_1_L2A",
+    "date": "2025-11-08",
+    "lon": -72.35112774011809,
+    "lat": 18.556772876453298,
+    "area_px": 18,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:29:09.782251+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20251118_0_L2A|-72.3502_18.5647": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20251118_0_L2A",
+    "date": "2025-11-18",
+    "lon": -72.35023239419634,
+    "lat": 18.564678165363837,
+    "area_px": 8,
+    "status": "skipped",
+    "reviewed_at": "2026-10-02T14:13:56.516119+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20251118_0_L2A|-72.3532_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20251118_0_L2A",
+    "date": "2025-11-18",
+    "lon": -72.3531719022084,
+    "lat": 18.556734344674094,
+    "area_px": 40,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:13:58.744996+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20251218_0_L2A|-72.3511_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20251218_0_L2A",
+    "date": "2025-12-18",
+    "lon": -72.35105924803356,
+    "lat": 18.556737423668935,
+    "area_px": 16,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:14:01.436177+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260117_0_L2A|-72.3546_18.5573": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260117_0_L2A",
+    "date": "2026-01-17",
+    "lon": -72.3545708862709,
+    "lat": 18.557345459674853,
+    "area_px": 8,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:05.811432+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260318_0_L2A|-72.3533_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260318_0_L2A",
+    "date": "2026-03-18",
+    "lon": -72.35329266618415,
+    "lat": 18.55673152397831,
+    "area_px": 40,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:14:15.037287+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260318_0_L2A|-72.3511_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260318_0_L2A",
+    "date": "2026-03-18",
+    "lon": -72.35105564593863,
+    "lat": 18.55674075947025,
+    "area_px": 15,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.3514806218588,
+            18.556871112901213
+          ],
+          [
+            -72.34979975885528,
+            18.556847504722025
+          ],
+          [
+            -72.34980884522736,
+            18.55625920285988
+          ],
+          [
+            -72.35148970248437,
+            18.556282810237562
+          ],
+          [
+            -72.3514806218588,
+            18.556871112901213
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 17.8,
+    "corrected_bbox_h_px": 6.5,
+    "box_edited_at": "2026-10-02T14:14:19.861255+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260427_0_L2A|-72.3533_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260427_0_L2A",
+    "date": "2026-04-27",
+    "lon": -72.35326589498445,
+    "lat": 18.556746423128633,
+    "area_px": 47,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:14:23.473776+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260517_0_L2A|-72.3511_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260517_0_L2A",
+    "date": "2026-05-17",
+    "lon": -72.35108453580484,
+    "lat": 18.556745414749983,
+    "area_px": 17,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:14:45.215790+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260517_0_L2A|-72.353_18.5567": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260517_0_L2A",
+    "date": "2026-05-17",
+    "lon": -72.35295750602522,
+    "lat": 18.556660994350427,
+    "area_px": 19,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:14:45.713779+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260626_0_L2A|-72.3502_18.5587": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260626_0_L2A",
+    "date": "2026-06-26",
+    "lon": -72.35015686500836,
+    "lat": 18.55867066550766,
+    "area_px": 9,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:47.243753+00:00"
+  },
+  "port_au_prince_main|optical|S2C_18QYF_20260626_0_L2A|-72.3544_18.5583": {
+    "site": "port_au_prince_main",
+    "item_id": "S2C_18QYF_20260626_0_L2A",
+    "date": "2026-06-26",
+    "lon": -72.35441238021005,
+    "lat": 18.55832905309199,
+    "area_px": 9,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:48.452003+00:00"
+  },
+  "port_lafito|optical|S2A_18QYF_20251001_0_L2A|-72.3651_18.6935": {
+    "site": "port_lafito",
+    "item_id": "S2A_18QYF_20251001_0_L2A",
+    "date": "2025-10-01",
+    "lon": -72.36505624501956,
+    "lat": 18.693512487661025,
+    "area_px": 34,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:14:49.829738+00:00"
+  },
+  "port_lafito|optical|S2A_18QYF_20260109_0_L2A|-72.364_18.6973": {
+    "site": "port_lafito",
+    "item_id": "S2A_18QYF_20260109_0_L2A",
+    "date": "2026-01-09",
+    "lon": -72.3640399218669,
+    "lat": 18.69726083742,
+    "area_px": 12,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:51.153499+00:00"
+  },
+  "port_lafito|optical|S2A_18QYF_20260109_0_L2A|-72.3659_18.6945": {
+    "site": "port_lafito",
+    "item_id": "S2A_18QYF_20260109_0_L2A",
+    "date": "2026-01-09",
+    "lon": -72.36588785012758,
+    "lat": 18.694468888193907,
+    "area_px": 13,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:52.395726+00:00"
+  },
+  "port_lafito|optical|S2A_18QYF_20260109_0_L2A|-72.3646_18.6937": {
+    "site": "port_lafito",
+    "item_id": "S2A_18QYF_20260109_0_L2A",
+    "date": "2026-01-09",
+    "lon": -72.36457245425765,
+    "lat": 18.69366138209256,
+    "area_px": 29,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:53.439591+00:00"
+  },
+  "port_lafito|optical|S2A_18QYF_20260429_0_L2A|-72.3644_18.6972": {
+    "site": "port_lafito",
+    "item_id": "S2A_18QYF_20260429_0_L2A",
+    "date": "2026-04-29",
+    "lon": -72.36443990467096,
+    "lat": 18.697183684430826,
+    "area_px": 16,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:54.351635+00:00"
+  },
+  "port_lafito|optical|S2A_18QYF_20260429_1_L2A|-72.3644_18.6972": {
+    "site": "port_lafito",
+    "item_id": "S2A_18QYF_20260429_1_L2A",
+    "date": "2026-04-29",
+    "lon": -72.36443990467096,
+    "lat": 18.697183684430826,
+    "area_px": 16,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:55.671644+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260211_0_L2A|-72.3637_18.6975": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260211_0_L2A",
+    "date": "2026-02-11",
+    "lon": -72.36371218399123,
+    "lat": 18.697517103886057,
+    "area_px": 9,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:56.253632+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260211_0_L2A|-72.364_18.6969": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260211_0_L2A",
+    "date": "2026-02-11",
+    "lon": -72.36402582181188,
+    "lat": 18.696904766392446,
+    "area_px": 62,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:56.797663+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260502_0_L2A|-72.3641_18.6972": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260502_0_L2A",
+    "date": "2026-05-02",
+    "lon": -72.3641448341353,
+    "lat": 18.697220794146382,
+    "area_px": 58,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:57.365818+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260502_0_L2A|-72.3647_18.6937": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260502_0_L2A",
+    "date": "2026-05-02",
+    "lon": -72.36472526062175,
+    "lat": 18.693671509755855,
+    "area_px": 32,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:58.537617+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260611_0_L2A|-72.3641_18.697": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260611_0_L2A",
+    "date": "2026-06-11",
+    "lon": -72.364050755151,
+    "lat": 18.69704415528539,
+    "area_px": 113,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:14:59.305603+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260611_0_L2A|-72.3671_18.6968": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260611_0_L2A",
+    "date": "2026-06-11",
+    "lon": -72.36711338024033,
+    "lat": 18.696764532915832,
+    "area_px": 13,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:00.029672+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260611_0_L2A|-72.3676_18.6966": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260611_0_L2A",
+    "date": "2026-06-11",
+    "lon": -72.36760625095451,
+    "lat": 18.696623387391657,
+    "area_px": 19,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:00.575541+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260611_0_L2A|-72.3668_18.6921": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260611_0_L2A",
+    "date": "2026-06-11",
+    "lon": -72.3668067165724,
+    "lat": 18.69208528252542,
+    "area_px": 13,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:01.189638+00:00"
+  },
+  "port_lafito|optical|S2B_18QYF_20260701_0_L2A|-72.3663_18.6946": {
+    "site": "port_lafito",
+    "item_id": "S2B_18QYF_20260701_0_L2A",
+    "date": "2026-07-01",
+    "lon": -72.36628662948817,
+    "lat": 18.694606473664958,
+    "area_px": 13,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:02.101602+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20250919_0_L2A|-72.367_18.6925": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20250919_0_L2A",
+    "date": "2025-09-19",
+    "lon": -72.36703620310885,
+    "lat": 18.69254874048895,
+    "area_px": 255,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:02.785482+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20250919_0_L2A|-72.3645_18.6921": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20250919_0_L2A",
+    "date": "2025-09-19",
+    "lon": -72.36445230128982,
+    "lat": 18.692086929138302,
+    "area_px": 13,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:03.403554+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20250919_0_L2A|-72.3651_18.692": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20250919_0_L2A",
+    "date": "2025-09-19",
+    "lon": -72.36508429319301,
+    "lat": 18.69203040104537,
+    "area_px": 12,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:03.873713+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20251019_0_L2A|-72.3651_18.6935": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20251019_0_L2A",
+    "date": "2025-10-19",
+    "lon": -72.36506474780074,
+    "lat": 18.69354835227466,
+    "area_px": 48,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:15:05.543573+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20251118_0_L2A|-72.3664_18.6943": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20251118_0_L2A",
+    "date": "2025-11-18",
+    "lon": -72.3663709841228,
+    "lat": 18.69433674848631,
+    "area_px": 13,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:15:07.135513+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20251218_0_L2A|-72.3643_18.6971": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20251218_0_L2A",
+    "date": "2025-12-18",
+    "lon": -72.36429379447034,
+    "lat": 18.697057462679226,
+    "area_px": 16,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:09.797625+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20251218_0_L2A|-72.3662_18.6942": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20251218_0_L2A",
+    "date": "2025-12-18",
+    "lon": -72.36623914870914,
+    "lat": 18.69420074341676,
+    "area_px": 32,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:15:11.417464+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20251218_0_L2A|-72.3644_18.6935": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20251218_0_L2A",
+    "date": "2025-12-18",
+    "lon": -72.36437774543589,
+    "lat": 18.693548100781204,
+    "area_px": 8,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:12.725506+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260117_0_L2A|-72.3638_18.6974": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260117_0_L2A",
+    "date": "2026-01-17",
+    "lon": -72.36384375413226,
+    "lat": 18.69743492230485,
+    "area_px": 8,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:13.637444+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260117_0_L2A|-72.3654_18.6941": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260117_0_L2A",
+    "date": "2026-01-17",
+    "lon": -72.36536504775701,
+    "lat": 18.694128884550253,
+    "area_px": 9,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.36594925561653,
+            18.69396592286789
+          ],
+          [
+            -72.36440592466495,
+            18.693944229596337
+          ],
+          [
+            -72.36442026962787,
+            18.693017656649815
+          ],
+          [
+            -72.36596359220313,
+            18.693039348768714
+          ],
+          [
+            -72.36594925561653,
+            18.69396592286789
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 16.3,
+    "corrected_bbox_h_px": 10.3,
+    "box_edited_at": "2026-10-02T14:15:18.813061+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260117_0_L2A|-72.3651_18.6936": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260117_0_L2A",
+    "date": "2026-01-17",
+    "lon": -72.3651302535705,
+    "lat": 18.69358993851712,
+    "area_px": 65,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:15:23.289439+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260318_0_L2A|-72.3639_18.6974": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260318_0_L2A",
+    "date": "2026-03-18",
+    "lon": -72.36385612113769,
+    "lat": 18.697401232516132,
+    "area_px": 16,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:24.753324+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260318_0_L2A|-72.3643_18.6968": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260318_0_L2A",
+    "date": "2026-03-18",
+    "lon": -72.36432622793421,
+    "lat": 18.696766045526484,
+    "area_px": 14,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:25.331223+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260318_0_L2A|-72.3637_18.6969": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260318_0_L2A",
+    "date": "2026-03-18",
+    "lon": -72.36366450700186,
+    "lat": 18.696924445026458,
+    "area_px": 10,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:25.803282+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260427_0_L2A|-72.3642_18.6973": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260427_0_L2A",
+    "date": "2026-04-27",
+    "lon": -72.36424773847996,
+    "lat": 18.697254598900795,
+    "area_px": 23,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:26.281224+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260427_0_L2A|-72.3638_18.6966": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260427_0_L2A",
+    "date": "2026-04-27",
+    "lon": -72.36384273881767,
+    "lat": 18.696565738767642,
+    "area_px": 9,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:26.727259+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260427_0_L2A|-72.364_18.6933": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260427_0_L2A",
+    "date": "2026-04-27",
+    "lon": -72.36399061745757,
+    "lat": 18.693305611049933,
+    "area_px": 8,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:28.029656+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260626_0_L2A|-72.3642_18.697": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260626_0_L2A",
+    "date": "2026-06-26",
+    "lon": -72.36415072730439,
+    "lat": 18.697008371829387,
+    "area_px": 123,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:28.695469+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260626_0_L2A|-72.3656_18.694": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260626_0_L2A",
+    "date": "2026-06-26",
+    "lon": -72.36563509658878,
+    "lat": 18.69396837789269,
+    "area_px": 240,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.36669107588634,
+            18.69432532475347
+          ],
+          [
+            -72.36477734063794,
+            18.694298430281542
+          ],
+          [
+            -72.36479373283744,
+            18.693239489485105
+          ],
+          [
+            -72.36670745621515,
+            18.693266382323902
+          ],
+          [
+            -72.36669107588634,
+            18.69432532475347
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 20.2,
+    "corrected_bbox_h_px": 11.7,
+    "box_edited_at": "2026-10-02T14:15:33.479517+00:00"
+  },
+  "port_lafito|optical|S2C_18QYF_20260626_0_L2A|-72.3671_18.6924": {
+    "site": "port_lafito",
+    "item_id": "S2C_18QYF_20260626_0_L2A",
+    "date": "2026-06-26",
+    "lon": -72.36708664384798,
+    "lat": 18.69243103623176,
+    "area_px": 168,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:36.491145+00:00"
+  },
+  "cap_haitien_port|optical|S2A_18QYG_20251220_0_L2A|-72.1935_19.759": {
+    "site": "cap_haitien_port",
+    "item_id": "S2A_18QYG_20251220_0_L2A",
+    "date": "2025-12-20",
+    "lon": -72.1934608307464,
+    "lat": 19.75896877265184,
+    "area_px": 14,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19447768612311,
+            19.759186222832025
+          ],
+          [
+            -72.19307990621503,
+            19.75916429352175
+          ],
+          [
+            -72.19310127213515,
+            19.757943886418627
+          ],
+          [
+            -72.19449904143754,
+            19.757965814264786
+          ],
+          [
+            -72.19447768612311,
+            19.759186222832025
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 14.7,
+    "corrected_bbox_h_px": 13.5,
+    "box_edited_at": "2026-10-02T14:15:42.956529+00:00"
+  },
+  "cap_haitien_port|optical|S2A_18QYG_20251220_0_L2A|-72.1941_19.7583": {
+    "site": "cap_haitien_port",
+    "item_id": "S2A_18QYG_20251220_0_L2A",
+    "date": "2025-12-20",
+    "lon": -72.19405598968603,
+    "lat": 19.758257587167563,
+    "area_px": 11,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:15:47.457234+00:00"
+  },
+  "cap_haitien_port|optical|S2A_18QYG_20260409_0_L2A|-72.195_19.7581": {
+    "site": "cap_haitien_port",
+    "item_id": "S2A_18QYG_20260409_0_L2A",
+    "date": "2026-04-09",
+    "lon": -72.1950059268318,
+    "lat": 19.75808370759293,
+    "area_px": 9,
+    "status": "skipped",
+    "reviewed_at": "2026-10-02T14:15:49.435286+00:00"
+  },
+  "cap_haitien_port|optical|S2A_18QYG_20260817_0_L2A|-72.1964_19.7587": {
+    "site": "cap_haitien_port",
+    "item_id": "S2A_18QYG_20260817_0_L2A",
+    "date": "2026-08-17",
+    "lon": -72.19639130477283,
+    "lat": 19.758692281110026,
+    "area_px": 8,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19655104275822,
+            19.75891642067297
+          ],
+          [
+            -72.19481158342577,
+            19.7588891497118
+          ],
+          [
+            -72.19482727632837,
+            19.757992222664637
+          ],
+          [
+            -72.19656672596095,
+            19.758019492287644
+          ],
+          [
+            -72.19655104275822,
+            19.75891642067297
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 18.2,
+    "corrected_bbox_h_px": 9.9,
+    "box_edited_at": "2026-10-02T14:15:54.470701+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20251103_0_L2A|-72.1974_19.7585": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20251103_0_L2A",
+    "date": "2025-11-03",
+    "lon": -72.19742437847222,
+    "lat": 19.75854294701798,
+    "area_px": 18,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:16:01.344796+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20260621_0_L2A|-72.1934_19.759": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20260621_0_L2A",
+    "date": "2026-06-21",
+    "lon": -72.19343160834343,
+    "lat": 19.758967176092614,
+    "area_px": 17,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.1944426703847,
+            19.75928862787802
+          ],
+          [
+            -72.1930759514009,
+            19.759267185630293
+          ],
+          [
+            -72.19309860453347,
+            19.7579732600402
+          ],
+          [
+            -72.19446531252254,
+            19.757994700770098
+          ],
+          [
+            -72.1944426703847,
+            19.75928862787802
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 14.3,
+    "corrected_bbox_h_px": 14.3,
+    "box_edited_at": "2026-10-02T14:16:10.366991+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20260621_0_L2A|-72.1954_19.7583": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20260621_0_L2A",
+    "date": "2026-06-21",
+    "lon": -72.19542497491584,
+    "lat": 19.758275729065577,
+    "area_px": 37,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19645303131297,
+            19.758847898623063
+          ],
+          [
+            -72.19455826422121,
+            19.758818190995733
+          ],
+          [
+            -72.19457524485522,
+            19.75784774553732
+          ],
+          [
+            -72.19647000051508,
+            19.75787745158743
+          ],
+          [
+            -72.19645303131297,
+            19.758847898623063
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 19.9,
+    "corrected_bbox_h_px": 10.8,
+    "box_edited_at": "2026-10-02T14:16:18.464346+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20260731_0_L2A|-72.1933_19.7591": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20260731_0_L2A",
+    "date": "2026-07-31",
+    "lon": -72.19331750035921,
+    "lat": 19.759140645043477,
+    "area_px": 20,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19444121817416,
+            19.75924855924115
+          ],
+          [
+            -72.19309003041697,
+            19.75922736074403
+          ],
+          [
+            -72.1931121685662,
+            19.757962842535147
+          ],
+          [
+            -72.19446334570064,
+            19.75798403956579
+          ],
+          [
+            -72.19444121817416,
+            19.75924855924115
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 14.2,
+    "corrected_bbox_h_px": 14.0,
+    "box_edited_at": "2026-10-02T14:16:27.091259+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20260731_0_L2A|-72.198_19.7584": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20260731_0_L2A",
+    "date": "2026-07-31",
+    "lon": -72.19796589250194,
+    "lat": 19.758415210436233,
+    "area_px": 38,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:16:29.331992+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20260731_0_L2A|-72.1938_19.7585": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20260731_0_L2A",
+    "date": "2026-07-31",
+    "lon": -72.19376515007367,
+    "lat": 19.75849973977737,
+    "area_px": 17,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:16:31.723436+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20260731_0_L2A|-72.197_19.7567": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20260731_0_L2A",
+    "date": "2026-07-31",
+    "lon": -72.19702157146862,
+    "lat": 19.75673366384456,
+    "area_px": 33,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:16:44.512189+00:00"
+  },
+  "cap_haitien_port|optical|S2B_18QYG_20260820_0_L2A|-72.1965_19.7586": {
+    "site": "cap_haitien_port",
+    "item_id": "S2B_18QYG_20260820_0_L2A",
+    "date": "2026-08-20",
+    "lon": -72.19649031616368,
+    "lat": 19.75860765150198,
+    "area_px": 22,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19645927444914,
+            19.7589570669816
+          ],
+          [
+            -72.19485959271267,
+            19.75893198719068
+          ],
+          [
+            -72.19487605713229,
+            19.757990948940293
+          ],
+          [
+            -72.19647572950963,
+            19.75801602744005
+          ],
+          [
+            -72.19645927444914,
+            19.7589570669816
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 16.8,
+    "corrected_bbox_h_px": 10.4,
+    "box_edited_at": "2026-10-02T14:16:49.679272+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20250929_0_L2A|-72.198_19.7585": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20250929_0_L2A",
+    "date": "2025-09-29",
+    "lon": -72.19804613450646,
+    "lat": 19.75848375992407,
+    "area_px": 31,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:16:52.242563+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20250929_0_L2A|-72.1975_19.7567": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20250929_0_L2A",
+    "date": "2025-09-29",
+    "lon": -72.19752650508347,
+    "lat": 19.756716267609818,
+    "area_px": 24,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:16:53.008841+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260216_0_L2A|-72.1936_19.7589": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260216_0_L2A",
+    "date": "2026-02-16",
+    "lon": -72.19356042750061,
+    "lat": 19.75888262974562,
+    "area_px": 10,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19434138308554,
+            19.759108507445806
+          ],
+          [
+            -72.19328528317307,
+            19.759091938897622
+          ],
+          [
+            -72.19330201436564,
+            19.758136198234624
+          ],
+          [
+            -72.19435810800272,
+            19.758152765916506
+          ],
+          [
+            -72.19434138308554,
+            19.759108507445806
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 11.1,
+    "corrected_bbox_h_px": 10.6,
+    "box_edited_at": "2026-10-02T14:16:57.977853+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260226_0_L2A|-72.1948_19.7581": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260226_0_L2A",
+    "date": "2026-02-26",
+    "lon": -72.19476984686851,
+    "lat": 19.75808821319798,
+    "area_px": 11,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19637462383032,
+            19.758916131141707
+          ],
+          [
+            -72.1945730412803,
+            19.75888788413061
+          ],
+          [
+            -72.19459027916402,
+            19.757902734947344
+          ],
+          [
+            -72.19639185067965,
+            19.757930980436058
+          ],
+          [
+            -72.19637462383032,
+            19.758916131141707
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 18.9,
+    "corrected_bbox_h_px": 10.9,
+    "box_edited_at": "2026-10-02T14:17:24.031415+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260226_0_L2A|-72.1969_19.7567": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260226_0_L2A",
+    "date": "2026-02-26",
+    "lon": -72.19688488111144,
+    "lat": 19.756697487154746,
+    "area_px": 25,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:17:30.389711+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260427_0_L2A|-72.1949_19.7581": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260427_0_L2A",
+    "date": "2026-04-27",
+    "lon": -72.19487596441124,
+    "lat": 19.75809295525053,
+    "area_px": 16,
+    "status": null,
+    "reviewed_at": null,
+    "corrected_box": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -72.19619040587492,
+            19.75891324362122
+          ],
+          [
+            -72.1946062558161,
+            19.75888840506543
+          ],
+          [
+            -72.1946234934964,
+            19.75790325585409
+          ],
+          [
+            -72.19620763385254,
+            19.757928093071182
+          ],
+          [
+            -72.19619040587492,
+            19.75891324362122
+          ]
+        ]
+      ]
+    },
+    "corrected_bbox_w_px": 16.6,
+    "corrected_bbox_h_px": 10.9,
+    "box_edited_at": "2026-10-02T14:17:35.837380+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260507_0_L2A|-72.1937_19.7587": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260507_0_L2A",
+    "date": "2026-05-07",
+    "lon": -72.19367918353784,
+    "lat": 19.75865956512313,
+    "area_px": 23,
+    "status": "valid",
+    "reviewed_at": "2026-10-02T14:17:40.022779+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260507_0_L2A|-72.1973_19.7584": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260507_0_L2A",
+    "date": "2026-05-07",
+    "lon": -72.19725519882684,
+    "lat": 19.758371011163614,
+    "area_px": 24,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:17:41.601817+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260507_0_L2A|-72.1947_19.7581": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260507_0_L2A",
+    "date": "2026-05-07",
+    "lon": -72.19472945437487,
+    "lat": 19.758139562150284,
+    "area_px": 9,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:17:55.728031+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260626_0_L2A|-72.1975_19.7583": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260626_0_L2A",
+    "date": "2026-06-26",
+    "lon": -72.19745562941645,
+    "lat": 19.75825462897848,
+    "area_px": 171,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:17:56.623344+00:00"
+  },
+  "cap_haitien_port|optical|S2C_18QYG_20260626_0_L2A|-72.1971_19.7567": {
+    "site": "cap_haitien_port",
+    "item_id": "S2C_18QYG_20260626_0_L2A",
+    "date": "2026-06-26",
+    "lon": -72.19714739409828,
+    "lat": 19.756732259059273,
+    "area_px": 47,
+    "status": "invalid",
+    "reviewed_at": "2026-10-02T14:17:57.303632+00:00"
+  }
+}

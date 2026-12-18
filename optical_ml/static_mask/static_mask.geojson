@@ -1,0 +1,31 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -72.368893,
+     18.56806
+    ]
+   },
+   "properties": {
+    "cluster_id": "port_au_prince_main:0",
+    "site": "port_au_prince_main",
+    "n_dates": 175,
+    "occupancy": 0.694,
+    "first": "2021-10-05",
+    "last": "2026-11-23",
+    "span_days": 1875,
+    "spread_m": 7.8,
+    "radius_m": 30.0,
+    "source": "ai2",
+    "median_length_m": 134,
+    "review_valid": 0,
+    "review_invalid": 12,
+    "decision": "MASK: static object + often mislabelled"
+   }
+  }
+ ]
+}

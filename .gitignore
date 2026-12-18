@@ -1,0 +1,33 @@
+# Model weights (scripts/download_weights.sh) and AI2 code (scripts/setup_third_party.sh)
+optical_ml/checkpoints/
+optical_ml/third_party/
+
+# Imagery and run outputs: rebuilt by the pipeline, or taken from the data archive
+optical_ml/daily5y/*
+!optical_ml/daily5y/baseline_passes.csv
+!optical_ml/daily5y/catalog_meta.json
+optical_ml/s1/chips/
+optical_ml/s1/pred/
+optical_ml/s1/*.csv
+!optical_ml/s1/static_s1.csv
+optical_ml/s1/slc/crops/
+optical_ml/s1/slc/*.csv
+!optical_ml/s1/slc/baseline_dates.csv
+optical_ml/dock_filter/*.csv
+!optical_ml/dock_filter/reference_passes.csv
+optical_ml/dock_filter/review_round*/detections/
+optical_ml/vessel_size/*.csv
+optical_ml/predictions/
+optical_ml/chips/
+sar_pipeline/validation/s2_bands/
+sar_pipeline/docked_detections_optical/
+
+# Labels and scenes from the data archive (see README)
+SAR_validation/
+SAR_validation_pairs/
+s2_pipeline/
+
+*.log
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
